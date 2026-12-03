@@ -44,9 +44,34 @@ window.CACHANILLA = {
       "tarjetaEnPersona": true,
       "efectivo": true,
       "ivu": 11.5
+    },
+    "chat": {
+      "preguntas": [
+        {
+          "id": "q1",
+          "pregunta": "¿Venden a negocios o al por mayor?",
+          "claves": "mayor, mayoreo, negocio, comercio, colmado, cafeteria, cafe, reventa, factura, empresa",
+          "r": "Sí. Vendemos a comercios (cafeterías, colmados, oficinas) con pedido semanal, factura y recibo. Escríbele a Karen por WhatsApp al 939-351-0339 para darte precios de comercio.",
+          "activa": true
+        },
+        {
+          "id": "q2",
+          "pregunta": "¿Hacen entregas a domicilio?",
+          "claves": "entrega, entregan, delivery, domicilio, envio, llevan, uber",
+          "r": "[Escribe aquí si hacen entregas, a qué zonas y cuánto cuesta. Esta respuesta no se muestra hasta que la actives.]",
+          "activa": false
+        },
+        {
+          "id": "q3",
+          "pregunta": "¿Hacen pedidos especiales para fiestas o eventos?",
+          "claves": "fiesta, evento, cumpleanos, boda, bautizo, catering, especial, docena, cantidad",
+          "r": "[Escribe aquí si aceptan pedidos grandes para eventos y con cuántos días de anticipación. Esta respuesta no se muestra hasta que la actives.]",
+          "activa": false
+        }
+      ]
     }
   },
-  "actualizado": "2026-12-02T22:55:00",
+  "actualizado": "2026-12-02T23:30:00",
   "semana": "Menú del sábado 28 de noviembre",
   "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
   "diasPedido": [

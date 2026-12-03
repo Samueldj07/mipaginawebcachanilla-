@@ -37,6 +37,8 @@
       <button data-v="noticias">Noticias</button>
       <button data-v="instagram">Instagram</button>
       <button data-v="pagos">Pagos</button>
+      <button data-v="chat">Chat</button>
+      <button data-v="publicar">Publicaciones</button>
       <a href="horas.html">Horas</a>
       <a href="contabilidad.html">Contabilidad</a>
       <a href="admin.html">Administración</a>
@@ -92,6 +94,43 @@
       </div>
       <div class="fila"><span style="flex:1"></span><button class="b b-sec" id="igBajar">Descargar catalogo.js</button><button class="b b-rosa" id="igPublicar">Guardar y publicar</button></div>
       <div id="igPrev" style="margin-top:18px"></div>
+    </section>
+
+    <!-- CHAT -->
+    <section class="vista" id="chat">
+      <h2>Chat de clientes</h2>
+      <p class="sub">El chat de la página contesta solo con lo que está publicado (menú, precios, día de recogido, dirección, formas de pago) y con las respuestas que aprueben aquí. Lo que no sabe lo manda al WhatsApp de Karen. Una respuesta <b>apagada</b> no se muestra nunca.</p>
+      <div class="dos">
+        <div>
+          <div id="chatLista"></div>
+          <div class="fila" style="margin-top:12px"><button class="b b-sec" id="chatNueva">+ Nueva respuesta</button><span style="flex:1"></span><button class="b b-rosa" id="chatPublicar">Guardar y publicar</button></div>
+        </div>
+        <div class="caja">
+          <h3 style="margin-top:0">Probar el chat</h3>
+          <p class="sub" style="font-size:13px">Escribe una pregunta como la haría un cliente. Las respuestas sin publicar ya se prueban aquí.</p>
+          <div class="fila"><input id="chatPrueba" placeholder="¿Tienen conchas de chocolate?" style="flex:1;padding:10px;border:1.5px solid var(--linea);border-radius:10px;font:inherit"><button class="b b-pri" id="chatProbar">Probar</button></div>
+          <div id="chatRes" style="margin-top:12px;padding:12px;border-radius:12px;background:#fff;border:1px solid var(--linea);font-size:14px;min-height:60px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICACIONES -->
+    <section class="vista" id="publicar">
+      <h2>Publicaciones para Instagram</h2>
+      <p class="sub">Se crean con el menú publicado y el próximo día de recogido. Descarga la imagen, copia el texto y publícalo desde la app de Instagram (o prográmalo en Meta Business Suite).</p>
+      <div class="fila" style="margin-bottom:12px">
+        <label class="campo">Formato<select id="pubFormato"><option value="post">Publicación (1080×1350)</option><option value="historia">Historia (1080×1920)</option></select></label>
+        <label class="campo">Título<input id="pubTitulo" value="¡Este sábado!" maxlength="40"></label>
+        <label class="campo" style="flex:1;min-width:200px">Destacado (opcional)<input id="pubEspecial" placeholder="Especial navideño: buñuelos y café de la olla" maxlength="70"></label>
+        <button class="b b-pri" id="pubCrear" style="align-self:flex-end">Crear</button>
+      </div>
+      <div class="dos">
+        <div class="caja" style="text-align:center"><canvas id="pubCanvas" width="1080" height="1350" style="width:100%;max-width:420px;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.15)"></canvas>
+          <div class="fila" style="justify-content:center;margin-top:10px"><button class="b b-rosa" id="pubBajar">Descargar imagen</button><button class="b b-sec" id="pubCompartir">Compartir…</button></div></div>
+        <div class="caja"><h3 style="margin-top:0">Texto para la publicación</h3>
+          <textarea id="pubTexto" rows="16" style="width:100%;padding:10px;border:1.5px solid var(--linea);border-radius:10px;font:inherit;font-size:14px"></textarea>
+          <div class="fila" style="margin-top:8px"><button class="b b-pri" id="pubCopiar">Copiar texto</button><a class="b b-sec" id="pubIg" href="https://www.instagram.com/" target="_blank" rel="noopener">Abrir Instagram</a></div></div>
+      </div>
     </section>
 
     <!-- PAGOS -->
@@ -173,6 +212,7 @@
 <script src="assets/js/catalogo.js"></script>
 <script src="assets/js/admin-comun.js"></script>
 <script src="assets/js/github.js"></script>
+<script src="assets/js/panel-extra.js" defer></script>
 <script>
   const s = sesionActual();
   const h = new Date().getHours();
@@ -379,6 +419,8 @@ window.CACHANILLA = ${JSON.stringify(datos, null, 2)};
     if (v === 'catalogo') pintarCatalogo();
     if (v === 'instagram') pintarIG();
     if (v === 'pagos') pintarPagos();
+    if (v === 'chat') pintarChat();
+    if (v === 'publicar') crearPublicacion();
     if (v === 'noticias') pintarNoticias();
     scrollTo(0, 0);
   }
