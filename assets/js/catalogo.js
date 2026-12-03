@@ -16,7 +16,7 @@ window.CACHANILLA = {
     "videoLocal": "assets/video/cachanilla.mp4",
     "eventos": [
       {
-        "fecha": "Sáb 28 nov",
+        "fecha": "Sáb 5 dic",
         "lugar": "Cocina del Ángel · 1109 Calle César González",
         "nota": "12:00 p.m. a 5:00 p.m. · Río Piedras, San Juan, PR 00925"
       },
@@ -46,90 +46,99 @@ window.CACHANILLA = {
       "ivu": 11.5
     }
   },
-  "actualizado": "2026-11-28T10:45:00",
+  "actualizado": "2026-12-02T22:55:00",
   "semana": "Menú del sábado 28 de noviembre",
   "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
   "diasPedido": [
     {
-      "fecha": "2026-11-28",
-      "etiqueta": "Sábado 28 de noviembre · 12 a 5 p.m. · Cocina del Ángel, 1109 Calle César González, Río Piedras"
+      "fecha": "2026-12-05",
+      "etiqueta": "Sábado 5 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 Calle César González, Río Piedras"
     }
   ],
   "cursos": [],
   "noticias": [
     {
-      "fecha": "2026-11-24",
-      "titulo": "¡Llegan los tamales rojos este sábado 28!",
-      "texto": "Este sábado 28 de noviembre, de 12:00 p.m. a 5:00 p.m., te esperamos en la Cocina del Ángel (1109 Calle César González, Río Piedras, San Juan, PR 00925) con tamales rojos de rajas con queso a $4 (cantidad limitada), panqué de plátano con nuez y chocolate, troncos de canela, empanadas de queso y guayaba y mucho más. ¡Apártalos antes de que se acaben!",
-      "img": "assets/img/promo-tamales-28nov.jpg",
+      "fecha": "2026-12-02",
+      "titulo": "Especial navideño este sábado 5: buñuelos enmielados y café de la olla",
+      "texto": "Este sábado 5 de diciembre, de 12:00 p.m. a 5:00 p.m., te esperamos en la Cocina del Ángel (1109 Calle César González, Río Piedras, San Juan, PR 00925). Llega el especial navideño: buñuelos enmielados con piloncillo y café de la olla de 12 oz a $5. Además: conchas, empanadas de cajeta, queso/piloncillo y queso/guayaba, piernitas, bigotes de cajeta, pelones y mantecadas de chocolate, polvorones tricolor y más.",
+      "img": "assets/img/productos/bunuelos.jpg",
       "enlace": "pedidos.html",
-      "boton": "Apartar mi pedido"
+      "boton": "Encarga tu pedido"
+    },
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Menú del sábado 5 de diciembre",
+      "texto": "Este es el pan que tendremos el sábado 5 de diciembre en la Cocina del Ángel. Encárgalo por adelantado para asegurar tu pedido.",
+      "img": "assets/img/menu-5dic.jpg",
+      "enlace": "menu.html",
+      "boton": "Ver el menú"
     }
   ],
   "productos": [
     {
-      "id": "p2",
-      "nombre": "Marranitos de piloncillo",
-      "precio": 2.5,
-      "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/marranito.jpg",
-      "desc": "Cochinitos de piloncillo y especias, suaves por dentro."
-    },
-    {
-      "id": "p14",
-      "nombre": "Cortadillo (pastel rosa)",
+      "id": "p3",
+      "nombre": "Bisquet integral de mantequilla",
       "precio": 3.5,
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/cortadillo.jpg",
-      "desc": "Cuadrito de pastel esponjoso con su cubierta rosa."
+      "img": "assets/img/productos/bisquet.jpg",
+      "desc": "Esponjoso, dorado y con mucha mantequilla."
     },
     {
-      "id": "e1",
-      "nombre": "Elotito de canela (pan fino)",
-      "precio": 4,
-      "cat": "Pan fino",
+      "id": "p12",
+      "nombre": "Cubiletes de queso",
+      "precio": 3,
+      "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/elotito.jpg",
-      "desc": "Pan fino en forma de elote, con canela."
+      "img": "assets/img/productos/cubilete.jpg",
+      "desc": "Cubilete relleno de queso."
     },
     {
-      "id": "e2",
-      "nombre": "Cuernitos de canela (pan fino)",
+      "id": "e5",
+      "nombre": "Empanadas",
       "precio": 4,
-      "cat": "Pan fino",
+      "cat": "Pan dulce",
       "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/cuernito.jpg",
-      "desc": "Cuernito de pan fino con canela, dorado y suave."
-    },
-    {
-      "id": "e3",
-      "nombre": "Pericos",
-      "precio": 4,
-      "cat": "Pan fino",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/pericos.jpg",
-      "desc": "Pan fino relleno de crema pastelera o de piña.",
+      "destacado": true,
+      "img": "assets/img/productos/empanadas.jpg",
+      "desc": "Empanadas horneadas rellenas de cajeta, queso y piloncillo o queso y guayaba.",
       "opciones": [
-        "Crema pastelera",
-        "Piña"
+        "Cajeta",
+        "Queso y piloncillo",
+        "Queso y guayaba"
       ]
     },
     {
-      "id": "e10",
-      "nombre": "Troncos de canela (pan fino)",
-      "precio": 4,
-      "cat": "Pan fino",
+      "id": "p9",
+      "nombre": "Piedras con chocolate",
+      "precio": 3,
+      "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/troncos-canela.jpg",
-      "desc": "Troncos de pan fino con canela."
+      "img": "assets/img/productos/piedra.jpg",
+      "desc": "Crujientes, con chocolate."
+    },
+    {
+      "id": "p4",
+      "nombre": "Telera",
+      "precio": 2.5,
+      "cat": "Pan salado",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/telera.jpg",
+      "desc": "Pan salado tradicional, perfecto para tortas."
+    },
+    {
+      "id": "p5",
+      "nombre": "Mini telera queso y jalapeño",
+      "precio": 2.5,
+      "cat": "Pan salado",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/telera-jalapeno.jpg",
+      "desc": "Mini telera rellena de queso con un toque de jalapeño."
     },
     {
       "id": "p1",
@@ -146,53 +155,18 @@ window.CACHANILLA = {
       ]
     },
     {
-      "id": "e11",
-      "nombre": "Panqué de plátano con nuez y chocolate",
-      "precio": 3.5,
-      "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/productos/panque-platano.jpg",
-      "desc": "Panqué húmedo de plátano con nuez y chocolate."
-    },
-    {
-      "id": "p9",
-      "nombre": "Piedras con chocolate",
-      "precio": 3,
-      "cat": "Pan dulce",
+      "id": "e1",
+      "nombre": "Elotitos de pan fino",
+      "precio": 4,
+      "cat": "Pan fino",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/piedra.jpg",
-      "desc": "Crujientes, con chocolate."
-    },
-    {
-      "id": "e5",
-      "nombre": "Empanadas",
-      "precio": 3.5,
-      "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/productos/empanadas.jpg",
-      "desc": "Empanadas horneadas rellenas de cajeta, queso y piloncillo o queso y guayaba.",
-      "opciones": [
-        "Cajeta",
-        "Queso y piloncillo",
-        "Queso y guayaba"
-      ]
-    },
-    {
-      "id": "e6",
-      "nombre": "Niño envuelto (fresa y coco)",
-      "precio": 4.5,
-      "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/productos/nino-envuelto.jpg",
-      "desc": "Rollo de pastel esponjoso relleno de fresa con coco."
+      "img": "assets/img/productos/elotito.jpg",
+      "desc": "Pan fino en forma de elote, con canela."
     },
     {
       "id": "p16",
-      "nombre": "Polvorón tricolor",
+      "nombre": "Polvorones tricolor",
       "precio": 1.5,
       "cat": "Pan dulce",
       "disponible": true,
@@ -201,51 +175,170 @@ window.CACHANILLA = {
       "desc": "Galleta de polvorón en tres colores."
     },
     {
+      "id": "p17",
+      "destacado": false,
+      "img": "",
+      "desc": "Mantecada esponjosa de chocolate.",
+      "nombre": "Mantecada de chocolate",
+      "precio": 3,
+      "cat": "Pan dulce",
+      "disponible": true
+    },
+    {
+      "id": "p18",
+      "destacado": false,
+      "img": "",
+      "desc": "Pan de chocolate.",
+      "nombre": "Pelones de chocolate",
+      "precio": 4,
+      "cat": "Pan dulce",
+      "disponible": true
+    },
+    {
+      "id": "p19",
+      "destacado": false,
+      "img": "",
+      "desc": "Pan fino con cajeta.",
+      "nombre": "Bigotes de cajeta",
+      "precio": 4,
+      "cat": "Pan fino",
+      "disponible": true
+    },
+    {
+      "id": "p20",
+      "destacado": false,
+      "img": "",
+      "desc": "Pan fino relleno de piña, crema pastelera o cajeta.",
+      "nombre": "Piernitas",
+      "precio": 4,
+      "cat": "Pan fino",
+      "opciones": [
+        "Piña",
+        "Crema pastelera",
+        "Cajeta"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "e10",
+      "nombre": "Troncos de canela (pan fino)",
+      "precio": 4,
+      "cat": "Pan fino",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/troncos-canela.jpg",
+      "desc": "Troncos de pan fino con canela."
+    },
+    {
+      "id": "n1",
+      "destacado": true,
+      "img": "assets/img/productos/bunuelos.jpg",
+      "desc": "Especial navideño: buñuelos crujientes bañados en miel de piloncillo.",
+      "nombre": "Buñuelos enmielados (piloncillo)",
+      "precio": 0,
+      "cat": "Especial navideño",
+      "disponible": false
+    },
+    {
+      "id": "d4",
+      "destacado": true,
+      "img": "",
+      "desc": "Café de la olla con canela y piloncillo. Especial navideño.",
+      "nombre": "Café de la olla 12 oz",
+      "precio": 5,
+      "cat": "Bebidas",
+      "disponible": true
+    },
+    {
+      "id": "p2",
+      "nombre": "Marranitos de piloncillo",
+      "precio": 2.5,
+      "cat": "Pan dulce",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/marranito.jpg",
+      "desc": "Cochinitos de piloncillo y especias, suaves por dentro."
+    },
+    {
+      "id": "p14",
+      "nombre": "Cortadillo (pastel rosa)",
+      "precio": 3.5,
+      "cat": "Pan dulce",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/cortadillo.jpg",
+      "desc": "Cuadrito de pastel esponjoso con su cubierta rosa."
+    },
+    {
+      "id": "e2",
+      "nombre": "Cuernitos de canela (pan fino)",
+      "precio": 4,
+      "cat": "Pan fino",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/cuernito.jpg",
+      "desc": "Cuernito de pan fino con canela, dorado y suave."
+    },
+    {
+      "id": "e3",
+      "nombre": "Pericos",
+      "precio": 4,
+      "cat": "Pan fino",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/pericos.jpg",
+      "desc": "Pan fino relleno de crema pastelera o de piña.",
+      "opciones": [
+        "Crema pastelera",
+        "Piña"
+      ]
+    },
+    {
+      "id": "e11",
+      "nombre": "Panqué de plátano con nuez y chocolate",
+      "precio": 3.5,
+      "cat": "Pan dulce",
+      "disponible": false,
+      "destacado": true,
+      "img": "assets/img/productos/panque-platano.jpg",
+      "desc": "Panqué húmedo de plátano con nuez y chocolate."
+    },
+    {
+      "id": "e6",
+      "nombre": "Niño envuelto (fresa y coco)",
+      "precio": 4.5,
+      "cat": "Pan dulce",
+      "disponible": false,
+      "destacado": true,
+      "img": "assets/img/productos/nino-envuelto.jpg",
+      "desc": "Rollo de pastel esponjoso relleno de fresa con coco."
+    },
+    {
       "id": "p13",
       "nombre": "Pan de muerto (cantidad limitada)",
       "precio": 3.5,
       "cat": "Pan dulce",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/pan-muerto.jpg",
       "desc": "Tradición mexicana con azahar y azúcar."
-    },
-    {
-      "id": "p3",
-      "nombre": "Bisquet de mantequilla",
-      "precio": 3.5,
-      "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/bisquet.jpg",
-      "desc": "Esponjoso, dorado y con mucha mantequilla."
     },
     {
       "id": "e8",
       "nombre": "Bolillo natural",
       "precio": 2.5,
       "cat": "Pan salado",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/bolillo.jpg",
       "desc": "El pan blanco clásico de México: crujiente por fuera y suave por dentro."
-    },
-    {
-      "id": "p5",
-      "nombre": "Bolillo mini queso y jalapeño",
-      "precio": 2.5,
-      "cat": "Pan salado",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/telera-jalapeno.jpg",
-      "desc": "Mini telera rellena de queso con un toque de jalapeño."
     },
     {
       "id": "e9",
       "nombre": "Bolillo mini queso y pepperoni",
       "precio": 2.5,
       "cat": "Pan salado",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/bolillo-pepperoni.jpg",
       "desc": "Mini bolillo relleno de queso y pepperoni."
@@ -255,7 +348,7 @@ window.CACHANILLA = {
       "nombre": "Tamales de rajas con queso (cantidad limitada)",
       "precio": 4,
       "cat": "Tamales",
-      "disponible": true,
+      "disponible": false,
       "destacado": true,
       "img": "assets/img/productos/tamales-rojos.jpg",
       "desc": "Tamal de masa roja relleno de rajas de chile con queso. ¡Cantidad limitada!"
@@ -265,20 +358,10 @@ window.CACHANILLA = {
       "nombre": "Tamales de rajas con queso · 6 piezas",
       "precio": 21,
       "cat": "Tamales",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/tamales-rojos.jpg",
       "desc": "Media docena de tamales de rajas con queso. Cantidad limitada."
-    },
-    {
-      "id": "p4",
-      "nombre": "Telera natural",
-      "precio": 2.5,
-      "cat": "Pan salado",
-      "disponible": false,
-      "destacado": false,
-      "img": "assets/img/productos/telera.jpg",
-      "desc": "Pan salado tradicional, perfecto para tortas."
     },
     {
       "id": "e4",
@@ -364,16 +447,6 @@ window.CACHANILLA = {
       "destacado": false,
       "img": "assets/img/productos/calvo.jpg",
       "desc": "Un clásico de la panadería mexicana."
-    },
-    {
-      "id": "p12",
-      "nombre": "Cubilete queso",
-      "precio": 3,
-      "cat": "Pan dulce",
-      "disponible": false,
-      "destacado": false,
-      "img": "assets/img/productos/cubilete.jpg",
-      "desc": "Cubilete relleno de queso."
     },
     {
       "id": "p15",
