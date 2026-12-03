@@ -158,3 +158,10 @@
   window.revelar = () => $$('.rev:not(.in)').forEach(el => io ? io.observe(el) : el.classList.add('in'));
   document.addEventListener('DOMContentLoaded', revelar);
 })();
+
+/* Chat de preguntas (respuestas aprobadas) en las páginas públicas */
+(() => {
+  if (!window.CACHANILLA || document.querySelector('script[src*="chat.js"]')) return;
+  const s = document.createElement('script'); s.src = 'assets/js/chat.js?v=' + encodeURIComponent(window.CACHANILLA.actualizado || ''); s.defer = true;
+  document.head.appendChild(s);
+})();
