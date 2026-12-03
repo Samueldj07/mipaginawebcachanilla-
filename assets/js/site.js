@@ -72,7 +72,7 @@
         </ul>
       </nav>
     </header>
-    ${U.direccion ? `<div class="barra-dir"><div class="wrap"><a href="${esc(U.mapa)}" target="_blank" rel="noopener">${PIN}<span><b>${esc(U.nombre)}</b> · ${esc(U.direccion)}, Río Piedras, San Juan, PR 00925</span></a>${U.horario ? `<span class="bd-hora">${esc(U.horario)}</span>` : ''}</div></div>` : ''}`;
+    ${U.direccion ? `<div class="barra-dir"><div class="wrap"><a href="${esc(U.mapa)}" target="_blank" rel="noopener">${PIN}<span><b>${esc(U.nombre)}</b> · ${esc(U.direccion)}, ${esc(U.ciudad)}</span></a>${U.horario ? `<span class="bd-hora">${esc(U.horario)}</span>` : ''}</div></div>` : ''}`;
     const b = $('.burger'), m = $('.menu');
     b.addEventListener('click', () => { m.classList.toggle('open'); b.setAttribute('aria-expanded', m.classList.contains('open')); });
   }

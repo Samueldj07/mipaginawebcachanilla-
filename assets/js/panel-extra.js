@@ -116,7 +116,7 @@ async function crearPublicacion() {
   // pie
   const pie = H - m - (hist ? 330 : 150);
   x.fillStyle = tinta; x.font = '700 30px Poppins'; x.fillText(`📍 ${U.nombre || ''}`, W / 2, pie);
-  x.font = '400 27px Poppins'; x.fillText(`${U.direccion || ''}, ${(U.ciudad || '').replace('Urb. Santa Rita, ', '')}`, W / 2, pie + 40);
+  x.font = '400 27px Poppins'; x.fillText(`${U.direccion || ''}, ${U.ciudad || ''}`, W / 2, pie + 40);
   x.fillStyle = rosa; x.font = '700 30px Poppins'; x.fillText('Encarga en lacachanillamx.com · WhatsApp ' + String(N.whatsapp).replace(/^1?(\d{3})(\d{3})(\d{4})$/, '$1-$2-$3'), W / 2, pie + 88);
   // texto
   const lista = prods.map(p => `• ${p.nombre}${p.opciones ? ' (' + p.opciones.join(', ') + ')' : ''} — $${Number(p.precio).toFixed(2).replace(/\.00$/, '')}`).join('\n');

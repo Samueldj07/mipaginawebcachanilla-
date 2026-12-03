@@ -17,8 +17,8 @@ window.CACHANILLA = {
     "eventos": [
       {
         "fecha": "Sáb 5 dic",
-        "lugar": "Cocina del Ángel · 1109 Calle César González",
-        "nota": "12:00 p.m. a 5:00 p.m. · Río Piedras, San Juan, PR 00925"
+        "lugar": "Cocina del Ángel · 1109 C. González",
+        "nota": "12:00 p.m. a 5:00 p.m. · San Juan, PR 00925"
       },
       {
         "fecha": "Sáb 19 dic",
@@ -28,12 +28,12 @@ window.CACHANILLA = {
     ],
     "ubicacion": {
       "nombre": "Cocina del Ángel",
-      "direccion": "1109 Calle César González",
-      "ciudad": "Urb. Santa Rita, Río Piedras, San Juan, PR 00925",
+      "direccion": "1109 C. González",
+      "ciudad": "San Juan, PR 00925, Puerto Rico",
       "horario": "Sábados de 12:00 p.m. a 5:00 p.m.",
-      "mapa": "https://www.google.com/maps/search/?api=1&query=1109%20Calle%20C%C3%A9sar%20Gonz%C3%A1lez%2C%20San%20Juan%2C%20PR%2000925",
-      "waze": "https://waze.com/ul?q=1109%20Calle%20C%C3%A9sar%20Gonz%C3%A1lez%2C%20San%20Juan%2C%20PR%2000925&navigate=yes",
-      "embed": "https://maps.google.com/maps?q=1109%20Calle%20C%C3%A9sar%20Gonz%C3%A1lez%2C%20San%20Juan%2C%20PR%2000925&z=17&output=embed",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=1109%20C.%20Gonz%C3%A1lez%2C%20San%20Juan%2C%2000925%2C%20Puerto%20Rico",
+      "waze": "https://waze.com/ul?q=1109%20C.%20Gonz%C3%A1lez%2C%20San%20Juan%2C%2000925%2C%20Puerto%20Rico&navigate=yes",
+      "embed": "https://maps.google.com/maps?q=1109%20C.%20Gonz%C3%A1lez%2C%20San%20Juan%2C%2000925%2C%20Puerto%20Rico&z=17&output=embed",
       "referencia": ""
     },
     "pagos": {
@@ -71,13 +71,13 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-02T23:30:00",
+  "actualizado": "2026-12-02T23:15:00",
   "semana": "Menú del sábado 28 de noviembre",
   "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
   "diasPedido": [
     {
       "fecha": "2026-12-05",
-      "etiqueta": "Sábado 5 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 Calle César González, Río Piedras"
+      "etiqueta": "Sábado 5 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
     }
   ],
   "cursos": [],
@@ -85,7 +85,7 @@ window.CACHANILLA = {
     {
       "fecha": "2026-12-02",
       "titulo": "Especial navideño este sábado 5: buñuelos enmielados y café de la olla",
-      "texto": "Este sábado 5 de diciembre, de 12:00 p.m. a 5:00 p.m., te esperamos en la Cocina del Ángel (1109 Calle César González, Río Piedras, San Juan, PR 00925). Llega el especial navideño: buñuelos enmielados con piloncillo y café de la olla de 12 oz a $5. Además: conchas, empanadas de cajeta, queso/piloncillo y queso/guayaba, piernitas, bigotes de cajeta, pelones y mantecadas de chocolate, polvorones tricolor y más.",
+      "texto": "Este sábado 5 de diciembre, de 12:00 p.m. a 5:00 p.m., te esperamos en la Cocina del Ángel (1109 C. González, San Juan, PR 00925). Llega el especial navideño: buñuelos enmielados con piloncillo y café de la olla de 12 oz a $5. Además: conchas, empanadas de cajeta, queso/piloncillo y queso/guayaba, piernitas, bigotes de cajeta, pelones y mantecadas de chocolate, polvorones tricolor y más.",
       "img": "assets/img/productos/bunuelos.jpg",
       "enlace": "pedidos.html",
       "boton": "Encarga tu pedido"
