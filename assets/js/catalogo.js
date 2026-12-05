@@ -71,7 +71,7 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-04T22:55:00",
+  "actualizado": "2026-12-05T12:05:00",
   "semana": "Menú del sábado 28 de noviembre",
   "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
   "diasPedido": [
@@ -260,9 +260,9 @@ window.CACHANILLA = {
       "img": "assets/img/productos/bunuelos.jpg",
       "desc": "Especial navideño: buñuelos crujientes bañados en miel de piloncillo.",
       "nombre": "Buñuelos enmielados (piloncillo)",
-      "precio": 0,
+      "precio": 3,
       "cat": "Especial navideño",
-      "disponible": false
+      "disponible": true
     },
     {
       "id": "d4",
