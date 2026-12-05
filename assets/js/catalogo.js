@@ -71,7 +71,7 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-02T23:15:00",
+  "actualizado": "2026-12-04T22:55:00",
   "semana": "Menú del sábado 28 de noviembre",
   "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
   "diasPedido": [
