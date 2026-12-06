@@ -16,14 +16,14 @@ window.CACHANILLA = {
     "videoLocal": "assets/video/cachanilla.mp4",
     "eventos": [
       {
-        "fecha": "Sáb 5 dic",
-        "lugar": "Cocina del Ángel · 1109 C. González",
-        "nota": "12:00 p.m. a 5:00 p.m. · San Juan, PR 00925"
-      },
-      {
         "fecha": "Sáb 19 dic",
         "lugar": "Verbena Navideña · Río Piedras",
         "nota": "Plaza de la Convalecencia"
+      },
+      {
+        "fecha": "Lun 4 y Mié 6 ene",
+        "lugar": "Recogido de Roscas de Reyes · Cocina del Ángel",
+        "nota": "10:00 a.m. a 2:00 p.m. · Preventa: encarga en Pedidos"
       }
     ],
     "ubicacion": {
@@ -71,35 +71,77 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-06T15:55:00",
+  "actualizado": "2026-12-06T16:10:00",
   "semana": "Menú del sábado 28 de noviembre",
-  "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
+  "pedidosNota": "Preventa de Rosca de Reyes: escoge lunes 4 o miércoles 6 de enero para recoger. Te confirmamos por WhatsApp.",
   "diasPedido": [
     {
-      "fecha": "2026-12-05",
-      "etiqueta": "Sábado 5 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+      "fecha": "2027-01-04",
+      "etiqueta": "Lunes 4 de enero · 10 a.m. a 2 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+    },
+    {
+      "fecha": "2027-01-06",
+      "etiqueta": "Miércoles 6 de enero (Día de Reyes) · 10 a.m. a 2 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
     }
   ],
   "cursos": [],
   "noticias": [
     {
-      "fecha": "2026-12-02",
-      "titulo": "Especial navideño este sábado 5: buñuelos enmielados y café de la olla",
-      "texto": "Este sábado 5 de diciembre, de 12:00 p.m. a 5:00 p.m., te esperamos en la Cocina del Ángel (1109 C. González, San Juan, PR 00925). Llega el especial navideño: buñuelos enmielados con piloncillo y café de la olla de 12 oz a $5. Además: conchas, empanadas de cajeta, queso/piloncillo y queso/guayaba, piernitas, bigotes de cajeta, pelones y mantecadas de chocolate, polvorones tricolor y más.",
-      "img": "assets/img/productos/bunuelos.jpg",
+      "fecha": "2026-12-06",
+      "titulo": "Preventa: Rosca de Reyes de La Cachanilla",
+      "texto": "Ya puedes apartar tu Rosca de Reyes. Rosca pequeña $26 (3 niñitos Jesús, rinde de 6 a 8 rebanadas) y Rosca familiar $46 (6 niñitos Jesús, rinde de 12 a 14 rebanadas). Para acompañar: champurrado de galleta y chocolate mexicano, 12 oz a $5. Precios + IVU. Recogido el lunes 4 o el miércoles 6 de enero, de 10:00 a.m. a 2:00 p.m., en nuestra panadería dentro de la Cocina del Ángel (1109 C. González, San Juan, PR 00925).",
+      "img": "assets/img/productos/rosca-reyes.jpg",
       "enlace": "pedidos.html",
-      "boton": "Encarga tu pedido"
+      "boton": "Apartar mi rosca"
     },
     {
-      "fecha": "2026-12-02",
-      "titulo": "Menú del sábado 5 de diciembre",
-      "texto": "Este es el pan que tendremos el sábado 5 de diciembre en la Cocina del Ángel. Encárgalo por adelantado para asegurar tu pedido.",
-      "img": "assets/img/menu-5dic.jpg",
-      "enlace": "menu.html",
-      "boton": "Ver el menú"
+      "fecha": "2026-12-06",
+      "titulo": "Rosca de Reyes: fechas de recogido",
+      "texto": "Recogido lunes 4 y miércoles 6 de enero, de 10:00 a.m. a 2:00 p.m., en la Cocina del Ángel, Río Piedras.",
+      "img": "assets/img/rosca-reyes-preventa.jpg",
+      "enlace": "pedidos.html",
+      "boton": "Encargar"
+    },
+    {
+      "fecha": "2026-12-06",
+      "titulo": "Nuestras roscas y precios",
+      "texto": "Rosca pequeña $26 · Rosca familiar $46 · Champurrado 12 oz $5 (+ IVU).",
+      "img": "assets/img/rosca-reyes-precios.jpg",
+      "enlace": "pedidos.html",
+      "boton": "Encargar"
     }
   ],
   "productos": [
+    {
+      "id": "r1",
+      "nombre": "Rosca de Reyes pequeña",
+      "precio": 26,
+      "cat": "Rosca de Reyes",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/productos/rosca-reyes.jpg",
+      "desc": "Preventa. Trae 3 niñitos Jesús. Rinde de 6 a 8 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m."
+    },
+    {
+      "id": "r2",
+      "nombre": "Rosca de Reyes familiar",
+      "precio": 46,
+      "cat": "Rosca de Reyes",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/productos/rosca-reyes.jpg",
+      "desc": "Preventa. Trae 6 niñitos Jesús. Rinde de 12 a 14 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m."
+    },
+    {
+      "id": "d5",
+      "nombre": "Champurrado 12 oz",
+      "precio": 5,
+      "cat": "Bebidas",
+      "disponible": true,
+      "destacado": false,
+      "img": "",
+      "desc": "Champurrado de galleta y chocolate mexicano. Para acompañar la rosca."
+    },
     {
       "id": "p3",
       "nombre": "Bisquet integral de mantequilla",
