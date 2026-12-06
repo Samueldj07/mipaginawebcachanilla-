@@ -71,7 +71,7 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-05T12:05:00",
+  "actualizado": "2026-12-06T15:55:00",
   "semana": "Menú del sábado 28 de noviembre",
   "pedidosNota": "Aparta tu pan para el sábado 28 de noviembre. Te confirmamos por WhatsApp. Los tamales y el pan de muerto son de cantidad limitada.",
   "diasPedido": [
@@ -212,7 +212,7 @@ window.CACHANILLA = {
     {
       "id": "p18",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/productos/pelones.jpg",
       "desc": "Pan de chocolate.",
       "nombre": "Pelones de chocolate",
       "precio": 4,
