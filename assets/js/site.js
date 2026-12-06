@@ -165,3 +165,47 @@
   const s = document.createElement('script'); s.src = 'assets/js/chat.js?v=' + encodeURIComponent(window.CACHANILLA.actualizado || ''); s.defer = true;
   document.head.appendChild(s);
 })();
+
+
+/* Carrusel de fotos de productos (solo productos con foto real) */
+(() => {
+  const pista = document.getElementById('carPista'); if (!pista || !window.CACHANILLA) return;
+  const D = window.CACHANILLA, esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const money = n => '$' + Number(n).toFixed(2).replace(/\.00$/, '');
+  const vistos = new Set();
+  const prods = (D.productos || []).filter(p => p.img && !vistos.has(p.img) && vistos.add(p.img))
+    .sort((a, b) => (b.disponible !== false) - (a.disponible !== false));
+  const sec = pista.closest('section'); sec.hidden = true;
+  const existe = p => new Promise(ok => { const im = new Image(); im.onload = () => ok(p); im.onerror = () => ok(null); im.src = p.img; });
+  Promise.all(prods.map(existe)).then(r => { const ok = r.filter(Boolean); if (!ok.length) return; sec.hidden = false; armar(ok); });
+  function armar(prods) {
+  pista.innerHTML = prods.map(p => `
+    <figure class="car-slide">
+      <img src="${esc(p.img)}" alt="${esc(p.nombre)}">
+      <figcaption><b>${esc(p.nombre.replace(/\s*\(cantidad limitada\)/i, ''))}</b>
+        ${p.disponible !== false && p.precio > 0 ? `<span>${money(p.precio)}</span><a href="pedidos.html">Encargar</a>` : '<span class="pronto">Pregunta cuándo vuelve</span>'}</figcaption>
+    </figure>`).join('');
+  const puntos = document.getElementById('carPuntos');
+  let i = 0, timer = null;
+  const slides = () => [...pista.querySelectorAll('.car-slide')];
+  const porVista = () => window.innerWidth < 640 ? 1 : window.innerWidth < 980 ? 2 : 3;
+  const maxI = () => Math.max(0, slides().length - porVista());
+  function ir(n) {
+    const ss = slides(); if (!ss.length) { sec.hidden = true; return; }
+    i = n > maxI() ? 0 : n < 0 ? maxI() : n;
+    pista.style.transform = `translateX(${-ss[0].offsetWidth * i - 18 * i}px)`;
+    [...puntos.children].forEach((d, k) => d.classList.toggle('on', k === i));
+  }
+  window.carRehacer = () => { puntos.innerHTML = Array.from({ length: maxI() + 1 }, (_, k) => `<button type="button" aria-label="Foto ${k + 1}"></button>`).join(''); [...puntos.children].forEach((d, k) => d.onclick = () => { ir(k); reiniciar(); }); ir(Math.min(i, maxI())); };
+  const reiniciar = () => { clearInterval(timer); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => ir(i + 1), 4000); };
+  document.querySelector('.car-fl.izq').onclick = () => { ir(i - 1); reiniciar(); };
+  document.querySelector('.car-fl.der').onclick = () => { ir(i + 1); reiniciar(); };
+  let x0 = null;
+  pista.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; clearInterval(timer); }, { passive: true });
+  pista.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) ir(i + (dx < 0 ? 1 : -1)); x0 = null; reiniciar(); });
+  const car = document.getElementById('carrusel');
+  car.addEventListener('mouseenter', () => clearInterval(timer)); car.addEventListener('mouseleave', reiniciar);
+  window.addEventListener('resize', () => carRehacer());
+  carRehacer(); reiniciar();
+  }
+})();

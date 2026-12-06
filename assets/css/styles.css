@@ -296,3 +296,22 @@ svg.pin{width:18px;height:18px;fill:currentColor;flex:none}
 
 .tot-dep{color:var(--rosa-marca,#ee5876)}
 #notaDep{margin-top:6px}
+
+/* Carrusel de productos */
+.seccion-carrusel{padding-bottom:30px}
+.carrusel{position:relative;overflow:hidden;padding:6px 4px 40px}
+.car-pista{display:flex;gap:18px;transition:transform .6s ease}
+.car-slide{flex:0 0 calc((100% - 36px)/3);margin:0;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 26px rgba(0,0,0,.12)}
+.car-slide img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.car-slide figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:14px 16px}
+.car-slide figcaption b{flex:1 1 100%;font-size:17px;color:var(--verde-marca,#006b50)}
+.car-slide figcaption span{font-weight:800;color:var(--rosa-marca,#ee5876);font-size:18px}
+.car-slide figcaption span.pronto{font-weight:600;font-size:14px;color:#8a7d6b}
+.car-slide figcaption a{margin-left:auto;background:var(--rosa-marca,#ee5876);color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.car-fl{position:absolute;top:calc(50% - 40px);z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--verde-marca,#006b50);font-size:30px;line-height:1;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}
+.car-fl.izq{left:8px}.car-fl.der{right:8px}
+.car-puntos{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:8px}
+.car-puntos button{width:11px;height:11px;border-radius:50%;border:0;background:#d9cbb6;cursor:pointer;padding:0}
+.car-puntos button.on{background:var(--rosa-marca,#ee5876);width:26px;border-radius:6px}
+@media (max-width:979px){.car-slide{flex-basis:calc((100% - 18px)/2)}}
+@media (max-width:639px){.car-slide{flex-basis:100%}}

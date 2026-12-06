@@ -1,6 +1,6 @@
 /* =====================================================================
    LA CACHANILLA · DATOS DEL NEGOCIO, MENÚ, NOTICIAS, EVENTOS Y CURSOS
-   Actualizado el 24 de noviembre de 2026 (menú del sábado 28).
+   Actualizado el 6 de diciembre de 2026 (preventa de Rosca de Reyes).
    Para cambiarlo usa el Panel (menú, noticias, Instagram) o Administración (cursos).
    ===================================================================== */
 window.CACHANILLA = {
@@ -78,8 +78,8 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-06T16:20:00",
-  "semana": "Menú del sábado 28 de noviembre",
+  "actualizado": "2026-12-06T16:50:00",
+  "semana": "Preventa Rosca de Reyes · recogido lunes 4 y miércoles 6 de enero",
   "pedidosNota": "Preventa de Rosca de Reyes: se reserva con el 50% del costo. Escoge lunes 4 o miércoles 6 de enero para recoger; te confirmamos por WhatsApp al recibir el depósito.",
   "diasPedido": [
     {
