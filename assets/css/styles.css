@@ -293,3 +293,6 @@ svg.pin{width:18px;height:18px;fill:currentColor;flex:none}
 .pago-btn.ath{background:#f26b21}.pago-btn.stripe{background:#635bff}.pago-btn.paypal{background:#003087}.pago-btn.venmo{background:#008cff}
 .pagos-pie{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:18px 0 0;font-size:14px}
 .pagos-pie span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:3px 10px;border-radius:999px}
+
+.tot-dep{color:var(--rosa-marca,#ee5876)}
+#notaDep{margin-top:6px}

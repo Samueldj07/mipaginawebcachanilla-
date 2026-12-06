@@ -34,6 +34,8 @@
         <div class="tot"><span>Subtotal</span><span id="total">$0.00</span></div>
         <div class="tot tot-ivu"><span>IVU (<span id="tasaIvu"></span>%)</span><span id="ivu">$0.00</span></div>
         <div class="tot"><span><b>Total</b></span><b id="totalIvu">$0.00</b></div>
+        <div class="tot tot-dep" id="filaDep" hidden><span><b>Depósito para reservar (50%)</b></span><b id="deposito">$0.00</b></div>
+        <p class="nota" id="notaDep" hidden>La preventa se reserva con el <b>50% del costo</b>. Tu pedido queda confirmado cuando recibimos el depósito; el resto se paga al recoger.</p>
         <p class="nota" id="notaPagos"></p>
         <form class="form" id="form">
           <label for="nombre">Tu nombre *</label>
@@ -57,8 +59,8 @@
           <button type="button" class="btn btn-borde" style="width:100%;justify-content:center;margin-top:8px" id="vaciar">Vaciar</button>
         </form>
         <div class="pagar-ahora" id="pagarAhora" hidden>
-          <h4>Paga ahora (opcional)</h4>
-          <p class="nota">Tu pedido se confirma por WhatsApp. Si quieres adelantar el pago, usa uno de estos y envíanos la captura.</p>
+          <h4 id="pagarTit">Paga ahora (opcional)</h4>
+          <p class="nota" id="pagarTxt">Tu pedido se confirma por WhatsApp. Si quieres adelantar el pago, usa uno de estos y envíanos la captura.</p>
           <div id="botonesPago"></div>
         </div>
       </aside>
@@ -129,7 +131,7 @@
     return Object.keys(pedido).map(k => { const { id, op } = partes(k), p = byId(id); return { k, p, op, q: pedido[k], nombre: p.nombre + (op ? ' (' + op + ')' : '') }; })
       .sort((a, b) => P.indexOf(a.p) - P.indexOf(b.p));
   }
-  let totalActual = 0;
+  let totalActual = 0, depositoActual = 0;
   { const ms = metodosPago();
     $('#pago').innerHTML = '<option value="">Elige…</option>' + ms.map(m => `<option>${esc(m.id)}</option>`).join('');
     $('#notaPagos').innerHTML = ms.length ? '<b>Aceptamos:</b> ' + ms.map(m => esc(m.titulo)).join(' · ') : ''; }
@@ -142,6 +144,8 @@
     $('#total').textContent = money(total); $('#ivu').textContent = money(ivu); $('#tasaIvu').textContent = tasa;
     $('#totalIvu').textContent = $('#mTotal').textContent = money(conIvu);
     totalActual = conIvu;
+    depositoActual = Math.round(ls.reduce((a, l) => a + (l.p.deposito ? l.p.precio * l.q * (1 + tasa / 100) * l.p.deposito : 0), 0) * 100) / 100;
+    $('#filaDep').hidden = $('#notaDep').hidden = !depositoActual; $('#deposito').textContent = money(depositoActual);
     $('#mCount').textContent = n + (n === 1 ? ' producto' : ' productos');
     $('#enviar').disabled = !n;
   }
@@ -174,6 +178,7 @@
       ...txt, '',
       `Subtotal: ${money(total)}`,
       `Total con IVU: ${money(totalActual)}`,
+      ...(depositoActual ? [`Depósito para reservar (50% de la preventa): ${money(depositoActual)}`] : []),
       `Pago: ${$('#pago').value || 'Lo decido al recoger'}`,
       `Nombre: ${$('#nombre').value.trim()}`,
       `Teléfono: ${$('#tel').value.trim()}`,
@@ -183,7 +188,10 @@
     ].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
     window.open(`https://wa.me/${D.negocio.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     toast('Abriendo WhatsApp… envía el mensaje para confirmar tu pedido');
-    const bp = botonesPago(totalActual);
+    const aPagar = depositoActual || totalActual;
+    $('#pagarTit').textContent = depositoActual ? `Reserva tu pedido: paga el depósito de ${money(depositoActual)}` : 'Paga ahora (opcional)';
+    $('#pagarTxt').textContent = depositoActual ? 'La preventa queda reservada al recibir el 50%. Paga con uno de estos y envíanos la captura por WhatsApp.' : 'Tu pedido se confirma por WhatsApp. Si quieres adelantar el pago, usa uno de estos y envíanos la captura.';
+    const bp = botonesPago(aPagar);
     if (bp) { $('#botonesPago').innerHTML = bp; $('#pagarAhora').hidden = false; $('#pagarAhora').scrollIntoView({ behavior: 'smooth', block: 'center' }); }
   });
 

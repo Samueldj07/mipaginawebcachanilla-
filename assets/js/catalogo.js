@@ -48,6 +48,13 @@ window.CACHANILLA = {
     "chat": {
       "preguntas": [
         {
+          "id": "q4",
+          "pregunta": "¿Cómo reservo la rosca? ¿Hay que dar depósito?",
+          "claves": "deposito, reservar, reserva, apartar, adelanto, separar, preventa, mitad, 50",
+          "r": "La preventa de la Rosca de Reyes se reserva con el 50% del costo. Haz tu pedido en lacachanillamx.com/pedidos.html (escoge lunes 4 o miércoles 6 de enero) y paga el depósito por ATH Móvil u otro método; el resto se paga al recoger.",
+          "activa": true
+        },
+        {
           "id": "q1",
           "pregunta": "¿Venden a negocios o al por mayor?",
           "claves": "mayor, mayoreo, negocio, comercio, colmado, cafeteria, cafe, reventa, factura, empresa",
@@ -71,9 +78,9 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-06T16:10:00",
+  "actualizado": "2026-12-06T16:20:00",
   "semana": "Menú del sábado 28 de noviembre",
-  "pedidosNota": "Preventa de Rosca de Reyes: escoge lunes 4 o miércoles 6 de enero para recoger. Te confirmamos por WhatsApp.",
+  "pedidosNota": "Preventa de Rosca de Reyes: se reserva con el 50% del costo. Escoge lunes 4 o miércoles 6 de enero para recoger; te confirmamos por WhatsApp al recibir el depósito.",
   "diasPedido": [
     {
       "fecha": "2027-01-04",
@@ -89,7 +96,7 @@ window.CACHANILLA = {
     {
       "fecha": "2026-12-06",
       "titulo": "Preventa: Rosca de Reyes de La Cachanilla",
-      "texto": "Ya puedes apartar tu Rosca de Reyes. Rosca pequeña $26 (3 niñitos Jesús, rinde de 6 a 8 rebanadas) y Rosca familiar $46 (6 niñitos Jesús, rinde de 12 a 14 rebanadas). Para acompañar: champurrado de galleta y chocolate mexicano, 12 oz a $5. Precios + IVU. Recogido el lunes 4 o el miércoles 6 de enero, de 10:00 a.m. a 2:00 p.m., en nuestra panadería dentro de la Cocina del Ángel (1109 C. González, San Juan, PR 00925).",
+      "texto": "Ya puedes apartar tu Rosca de Reyes. Rosca pequeña $26 (3 niñitos Jesús, rinde de 6 a 8 rebanadas) y Rosca familiar $46 (6 niñitos Jesús, rinde de 12 a 14 rebanadas). Para acompañar: champurrado de galleta y chocolate mexicano, 12 oz a $5. Precios + IVU. La preventa se reserva con el 50% del costo por ATH Móvil. Recogido el lunes 4 o el miércoles 6 de enero, de 10:00 a.m. a 2:00 p.m., en nuestra panadería dentro de la Cocina del Ángel (1109 C. González, San Juan, PR 00925).",
       "img": "assets/img/productos/rosca-reyes.jpg",
       "enlace": "pedidos.html",
       "boton": "Apartar mi rosca"
@@ -105,7 +112,7 @@ window.CACHANILLA = {
     {
       "fecha": "2026-12-06",
       "titulo": "Nuestras roscas y precios",
-      "texto": "Rosca pequeña $26 · Rosca familiar $46 · Champurrado 12 oz $5 (+ IVU).",
+      "texto": "Rosca pequeña $26 · Rosca familiar $46 · Champurrado 12 oz $5 (+ IVU). Se reserva con el 50%.",
       "img": "assets/img/rosca-reyes-precios.jpg",
       "enlace": "pedidos.html",
       "boton": "Encargar"
@@ -120,7 +127,8 @@ window.CACHANILLA = {
       "disponible": true,
       "destacado": true,
       "img": "assets/img/productos/rosca-reyes.jpg",
-      "desc": "Preventa. Trae 3 niñitos Jesús. Rinde de 6 a 8 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m."
+      "desc": "Preventa. Trae 3 niñitos Jesús. Rinde de 6 a 8 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m. Se reserva con el 50%.",
+      "deposito": 0.5
     },
     {
       "id": "r2",
@@ -130,7 +138,8 @@ window.CACHANILLA = {
       "disponible": true,
       "destacado": true,
       "img": "assets/img/productos/rosca-reyes.jpg",
-      "desc": "Preventa. Trae 6 niñitos Jesús. Rinde de 12 a 14 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m."
+      "desc": "Preventa. Trae 6 niñitos Jesús. Rinde de 12 a 14 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m. Se reserva con el 50%.",
+      "deposito": 0.5
     },
     {
       "id": "d5",
@@ -140,7 +149,8 @@ window.CACHANILLA = {
       "disponible": true,
       "destacado": false,
       "img": "",
-      "desc": "Champurrado de galleta y chocolate mexicano. Para acompañar la rosca."
+      "desc": "Champurrado de galleta y chocolate mexicano. Para acompañar la rosca. Se reserva con el 50%.",
+      "deposito": 0.5
     },
     {
       "id": "p3",
