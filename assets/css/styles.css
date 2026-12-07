@@ -315,3 +315,5 @@ svg.pin{width:18px;height:18px;fill:currentColor;flex:none}
 .car-puntos button.on{background:var(--rosa-marca,#ee5876);width:26px;border-radius:6px}
 @media (max-width:979px){.car-slide{flex-basis:calc((100% - 18px)/2)}}
 @media (max-width:639px){.car-slide{flex-basis:100%}}
+
+.card .solo-dia{display:inline-block;margin:2px 0 6px;padding:3px 10px;border-radius:999px;background:#fff1c2;color:#7a4a00;font-size:13px;font-weight:700}

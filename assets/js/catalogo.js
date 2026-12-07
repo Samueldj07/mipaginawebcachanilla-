@@ -16,6 +16,16 @@ window.CACHANILLA = {
     "videoLocal": "assets/video/cachanilla.mp4",
     "eventos": [
       {
+        "fecha": "Mié 9 dic",
+        "lugar": "Miércoles de antojitos mexicanos · Cocina del Ángel",
+        "nota": "8:00 a.m. a 1:00 p.m. · Chilaquiles, tamales y conchitas"
+      },
+      {
+        "fecha": "Sáb 12 dic",
+        "lugar": "Panadería La Cachanilla · Cocina del Ángel",
+        "nota": "12:00 p.m. a 5:00 p.m. o hasta agotar · 1109 C. González, San Juan"
+      },
+      {
         "fecha": "Sáb 19 dic",
         "lugar": "Verbena Navideña · Río Piedras",
         "nota": "Plaza de la Convalecencia"
@@ -78,21 +88,45 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-06T16:50:00",
-  "semana": "Preventa Rosca de Reyes · recogido lunes 4 y miércoles 6 de enero",
-  "pedidosNota": "Preventa de Rosca de Reyes: se reserva con el 50% del costo. Escoge lunes 4 o miércoles 6 de enero para recoger; te confirmamos por WhatsApp al recibir el depósito.",
+  "actualizado": "2026-12-07T09:50:00",
+  "semana": "Miércoles 9 (antojitos) · Sábado 12 de diciembre · Preventa de Roscas de Reyes",
+  "pedidosNota": "Escoge primero el día: cada día tiene su menú. Miércoles 9: antojitos de 8 a.m. a 1 p.m. Sábado 12: panadería de 12 a 5 p.m. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%. Venta al momento hasta agotar existencias.",
   "diasPedido": [
     {
+      "fecha": "2026-12-09",
+      "etiqueta": "Miércoles 9 de diciembre · Antojitos · 8 a.m. a 1 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+    },
+    {
+      "fecha": "2026-12-12",
+      "etiqueta": "Sábado 12 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+    },
+    {
       "fecha": "2027-01-04",
-      "etiqueta": "Lunes 4 de enero · 10 a.m. a 2 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+      "etiqueta": "Lunes 4 de enero (Roscas) · 10 a.m. a 2 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
     },
     {
       "fecha": "2027-01-06",
-      "etiqueta": "Miércoles 6 de enero (Día de Reyes) · 10 a.m. a 2 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+      "etiqueta": "Miércoles 6 de enero, Día de Reyes (Roscas) · 10 a.m. a 2 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
     }
   ],
   "cursos": [],
   "noticias": [
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Miércoles de antojitos mexicanos to go",
+      "texto": "Este miércoles 9 de diciembre, recogido de 8:00 a.m. a 1:00 p.m. en la Cocina del Ángel: chilaquiles rojos o verdes $13 (con frijoles con chorizo; pollo +$3), tamales estilo Sinaloa o verdes de pollo $4 o $21 por 6, y conchitas $3.50. Preordena o llega directo; venta al momento hasta agotar existencias.",
+      "img": "assets/img/menu-miercoles-antojitos.jpg",
+      "enlace": "pedidos.html",
+      "boton": "Ordenar para el miércoles"
+    },
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Menú del sábado 12 de diciembre",
+      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. Nuevo: roscas de Reyes individuales (clásica $6, Nutella o nuez $7), concha vegana y cemita de piloncillo vegana, cemitas poblanas y magdalenas. Especial de la semana: agua de horchata $5 y $8 y champurrado de galleta $5.",
+      "img": "assets/img/menu-12dic.jpg",
+      "enlace": "pedidos.html",
+      "boton": "Preordenar"
+    },
     {
       "fecha": "2026-12-06",
       "titulo": "Preventa: Rosca de Reyes de La Cachanilla",
@@ -120,47 +154,118 @@ window.CACHANILLA = {
   ],
   "productos": [
     {
-      "id": "r1",
-      "nombre": "Rosca de Reyes pequeña",
-      "precio": 26,
-      "cat": "Rosca de Reyes",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/productos/rosca-reyes.jpg",
-      "desc": "Preventa. Trae 3 niñitos Jesús. Rinde de 6 a 8 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m. Se reserva con el 50%.",
-      "deposito": 0.5
-    },
-    {
-      "id": "r2",
-      "nombre": "Rosca de Reyes familiar",
-      "precio": 46,
-      "cat": "Rosca de Reyes",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/productos/rosca-reyes.jpg",
-      "desc": "Preventa. Trae 6 niñitos Jesús. Rinde de 12 a 14 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m. Se reserva con el 50%.",
-      "deposito": 0.5
-    },
-    {
-      "id": "d5",
-      "nombre": "Champurrado 12 oz",
-      "precio": 5,
-      "cat": "Bebidas",
-      "disponible": true,
+      "id": "m1",
       "destacado": false,
       "img": "",
-      "desc": "Champurrado de galleta y chocolate mexicano. Para acompañar la rosca. Se reserva con el 50%.",
-      "deposito": 0.5
+      "desc": "Totopos bañados en salsa roja o verde, con frijoles preparados con chorizo mexicano. Con cebolla, cilantro, sour cream y queso mozzarella (dinos si quieres alguno sin).",
+      "nombre": "Chilaquiles",
+      "precio": 13,
+      "cat": "Antojitos (miércoles)",
+      "opciones": [
+        "Rojos",
+        "Verdes"
+      ],
+      "dias": [
+        "2026-12-09"
+      ],
+      "disponible": true
     },
     {
-      "id": "p3",
-      "nombre": "Bisquet integral de mantequilla",
+      "id": "m2",
+      "destacado": false,
+      "img": "",
+      "desc": "Agrégale pollo a tus chilaquiles.",
+      "nombre": "Pollo extra para chilaquiles",
+      "precio": 3,
+      "cat": "Antojitos (miércoles)",
+      "dias": [
+        "2026-12-09"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "e12",
+      "nombre": "Tamal mexicano",
+      "precio": 4,
+      "cat": "Antojitos (miércoles)",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/productos/tamales-rojos.jpg",
+      "desc": "Tamal salado. Precio por pieza.",
+      "opciones": [
+        "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
+        "Verde de pollo"
+      ],
+      "dias": [
+        "2026-12-09"
+      ]
+    },
+    {
+      "id": "e13",
+      "nombre": "Tamales mexicanos · 6 piezas",
+      "precio": 21,
+      "cat": "Antojitos (miércoles)",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/tamales-rojos.jpg",
+      "desc": "Media docena de tamales salados.",
+      "opciones": [
+        "Estilo Sinaloa",
+        "Verdes de pollo",
+        "Mitad y mitad"
+      ],
+      "dias": [
+        "2026-12-09"
+      ]
+    },
+    {
+      "id": "p1",
+      "nombre": "Concha",
       "precio": 3.5,
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/bisquet.jpg",
-      "desc": "Esponjoso, dorado y con mucha mantequilla."
+      "img": "assets/img/productos/concha.jpg",
+      "desc": "El miércoles: vainilla o chocolate. El sábado también de Oreo.",
+      "opciones": [
+        "Chocolate",
+        "Vainilla",
+        "Oreo"
+      ],
+      "dias": [
+        "2026-12-09",
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "s1",
+      "destacado": false,
+      "img": "",
+      "desc": "Rosquita individual.",
+      "nombre": "Rosca de Reyes individual clásica",
+      "precio": 6,
+      "cat": "Pan dulce",
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s2",
+      "destacado": false,
+      "img": "",
+      "desc": "Rosquita individual rellena.",
+      "nombre": "Rosca de Reyes individual Nutella/nuez",
+      "precio": 7,
+      "cat": "Pan dulce",
+      "opciones": [
+        "Nutella",
+        "Nuez"
+      ],
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
     },
     {
       "id": "p12",
@@ -170,7 +275,10 @@ window.CACHANILLA = {
       "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/cubilete.jpg",
-      "desc": "Cubilete relleno de queso."
+      "desc": "Cubilete relleno de queso.",
+      "dias": [
+        "2026-12-12"
+      ]
     },
     {
       "id": "e5",
@@ -182,9 +290,11 @@ window.CACHANILLA = {
       "img": "assets/img/productos/empanadas.jpg",
       "desc": "Empanadas horneadas rellenas de cajeta, queso y piloncillo o queso y guayaba.",
       "opciones": [
-        "Cajeta",
         "Queso y piloncillo",
         "Queso y guayaba"
+      ],
+      "dias": [
+        "2026-12-12"
       ]
     },
     {
@@ -195,51 +305,75 @@ window.CACHANILLA = {
       "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/piedra.jpg",
-      "desc": "Crujientes, con chocolate."
+      "desc": "Crujientes, con chocolate.",
+      "dias": [
+        "2026-12-12"
+      ]
     },
     {
-      "id": "p4",
-      "nombre": "Telera",
-      "precio": 2.5,
-      "cat": "Pan salado",
-      "disponible": true,
+      "id": "s3",
       "destacado": false,
-      "img": "assets/img/productos/telera.jpg",
-      "desc": "Pan salado tradicional, perfecto para tortas."
-    },
-    {
-      "id": "p5",
-      "nombre": "Mini telera queso y jalapeño",
-      "precio": 2.5,
+      "img": "",
+      "desc": "Pan de cemita poblana.",
+      "nombre": "Cemita poblana (salada)",
+      "precio": 3,
       "cat": "Pan salado",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/telera-jalapeno.jpg",
-      "desc": "Mini telera rellena de queso con un toque de jalapeño."
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
     },
     {
-      "id": "p1",
-      "nombre": "Concha",
+      "id": "s4",
+      "destacado": false,
+      "img": "",
+      "desc": "Cemita pequeña rellena de queso y jalapeño.",
+      "nombre": "Mini cemita poblana queso y jalapeño",
+      "precio": 3,
+      "cat": "Pan salado",
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s5",
+      "destacado": false,
+      "img": "",
+      "desc": "Concha hecha sin ingredientes de origen animal.",
+      "nombre": "Concha vegana",
+      "precio": 3.5,
+      "cat": "Vegano",
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "s6",
+      "destacado": false,
+      "img": "",
+      "desc": "Cemita dulce de piloncillo, vegana.",
+      "nombre": "Cemita de piloncillo vegana",
+      "precio": 3.5,
+      "cat": "Vegano",
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "p3",
+      "nombre": "Bisquet integral de mantequilla",
       "precio": 3.5,
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/concha.jpg",
-      "desc": "El clásico: pan suave con su costra de azúcar en chocolate o vainilla.",
-      "opciones": [
-        "Chocolate",
-        "Vainilla"
+      "img": "assets/img/productos/bisquet.jpg",
+      "desc": "Esponjoso, dorado y con mucha mantequilla.",
+      "dias": [
+        "2026-12-12"
       ]
-    },
-    {
-      "id": "e1",
-      "nombre": "Elotitos de pan fino",
-      "precio": 4,
-      "cat": "Pan fino",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/elotito.jpg",
-      "desc": "Pan fino en forma de elote, con canela."
     },
     {
       "id": "p16",
@@ -249,26 +383,26 @@ window.CACHANILLA = {
       "disponible": true,
       "destacado": false,
       "img": "",
-      "desc": "Galleta de polvorón en tres colores."
+      "desc": "Galleta de polvorón en tres colores.",
+      "dias": [
+        "2026-12-12"
+      ]
     },
     {
-      "id": "p17",
+      "id": "s7",
       "destacado": false,
       "img": "",
-      "desc": "Mantecada esponjosa de chocolate.",
-      "nombre": "Mantecada de chocolate",
+      "desc": "Magdalena esponjosa.",
+      "nombre": "Guayabas / Magdalenas",
       "precio": 3,
       "cat": "Pan dulce",
-      "disponible": true
-    },
-    {
-      "id": "p18",
-      "destacado": false,
-      "img": "assets/img/productos/pelones.jpg",
-      "desc": "Pan de chocolate.",
-      "nombre": "Pelones de chocolate",
-      "precio": 4,
-      "cat": "Pan dulce",
+      "opciones": [
+        "Chispas de chocolate",
+        "Grageas"
+      ],
+      "dias": [
+        "2026-12-12"
+      ],
       "disponible": true
     },
     {
@@ -279,7 +413,157 @@ window.CACHANILLA = {
       "nombre": "Bigotes de cajeta",
       "precio": 4,
       "cat": "Pan fino",
+      "disponible": true,
+      "dias": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "e10",
+      "nombre": "Troncos de canela (pan fino)",
+      "precio": 4,
+      "cat": "Pan fino",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/troncos-canela.jpg",
+      "desc": "Troncos de pan fino con canela.",
+      "dias": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "s8",
+      "destacado": false,
+      "img": "",
+      "desc": "Especial de la semana: horchata de arroz.",
+      "nombre": "Agua de horchata (chica)",
+      "precio": 5,
+      "cat": "Bebidas",
+      "dias": [
+        "2026-12-12"
+      ],
       "disponible": true
+    },
+    {
+      "id": "s9",
+      "destacado": false,
+      "img": "",
+      "desc": "Especial de la semana: horchata de arroz.",
+      "nombre": "Agua de horchata (grande)",
+      "precio": 8,
+      "cat": "Bebidas",
+      "dias": [
+        "2026-12-12"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "d1",
+      "nombre": "Champurrado de galleta",
+      "precio": 5,
+      "cat": "Bebidas",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/champurrado.jpg",
+      "desc": "Especial de la semana.",
+      "dias": [
+        "2026-12-12"
+      ]
+    },
+    {
+      "id": "r1",
+      "nombre": "Rosca de Reyes pequeña",
+      "precio": 26,
+      "cat": "Rosca de Reyes",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/productos/rosca-reyes.jpg",
+      "desc": "Preventa. Trae 3 niñitos Jesús. Rinde de 6 a 8 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m. Se reserva con el 50%.",
+      "deposito": 0.5,
+      "dias": [
+        "2027-01-04",
+        "2027-01-06"
+      ]
+    },
+    {
+      "id": "r2",
+      "nombre": "Rosca de Reyes familiar",
+      "precio": 46,
+      "cat": "Rosca de Reyes",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/productos/rosca-reyes.jpg",
+      "desc": "Preventa. Trae 6 niñitos Jesús. Rinde de 12 a 14 rebanadas. Recogido lunes 4 o miércoles 6 de enero, 10:00 a.m. a 2:00 p.m. Se reserva con el 50%.",
+      "deposito": 0.5,
+      "dias": [
+        "2027-01-04",
+        "2027-01-06"
+      ]
+    },
+    {
+      "id": "d5",
+      "nombre": "Champurrado (preventa de roscas)",
+      "precio": 5,
+      "cat": "Bebidas",
+      "disponible": true,
+      "destacado": false,
+      "img": "",
+      "desc": "Champurrado de galleta y chocolate mexicano. Para acompañar la rosca. Se reserva con el 50%.",
+      "deposito": 0.5,
+      "dias": [
+        "2027-01-04",
+        "2027-01-06"
+      ]
+    },
+    {
+      "id": "p4",
+      "nombre": "Telera",
+      "precio": 2.5,
+      "cat": "Pan salado",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/telera.jpg",
+      "desc": "Pan salado tradicional, perfecto para tortas."
+    },
+    {
+      "id": "p5",
+      "nombre": "Mini telera queso y jalapeño",
+      "precio": 2.5,
+      "cat": "Pan salado",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/telera-jalapeno.jpg",
+      "desc": "Mini telera rellena de queso con un toque de jalapeño."
+    },
+    {
+      "id": "e1",
+      "nombre": "Elotitos de pan fino",
+      "precio": 4,
+      "cat": "Pan fino",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/productos/elotito.jpg",
+      "desc": "Pan fino en forma de elote, con canela."
+    },
+    {
+      "id": "p17",
+      "destacado": false,
+      "img": "",
+      "desc": "Mantecada esponjosa de chocolate.",
+      "nombre": "Mantecada de chocolate",
+      "precio": 3,
+      "cat": "Pan dulce",
+      "disponible": false
+    },
+    {
+      "id": "p18",
+      "destacado": false,
+      "img": "assets/img/productos/pelones.jpg",
+      "desc": "Pan de chocolate.",
+      "nombre": "Pelones de chocolate",
+      "precio": 4,
+      "cat": "Pan dulce",
+      "disponible": false
     },
     {
       "id": "p20",
@@ -294,17 +578,7 @@ window.CACHANILLA = {
         "Crema pastelera",
         "Cajeta"
       ],
-      "disponible": true
-    },
-    {
-      "id": "e10",
-      "nombre": "Troncos de canela (pan fino)",
-      "precio": 4,
-      "cat": "Pan fino",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/troncos-canela.jpg",
-      "desc": "Troncos de pan fino con canela."
+      "disponible": false
     },
     {
       "id": "n1",
@@ -314,7 +588,7 @@ window.CACHANILLA = {
       "nombre": "Buñuelos enmielados (piloncillo)",
       "precio": 3,
       "cat": "Especial navideño",
-      "disponible": true
+      "disponible": false
     },
     {
       "id": "d4",
@@ -324,7 +598,7 @@ window.CACHANILLA = {
       "nombre": "Café de la olla 12 oz",
       "precio": 5,
       "cat": "Bebidas",
-      "disponible": true
+      "disponible": false
     },
     {
       "id": "p2",
@@ -421,26 +695,6 @@ window.CACHANILLA = {
       "desc": "Mini bolillo relleno de queso y pepperoni."
     },
     {
-      "id": "e12",
-      "nombre": "Tamales de rajas con queso (cantidad limitada)",
-      "precio": 4,
-      "cat": "Tamales",
-      "disponible": false,
-      "destacado": true,
-      "img": "assets/img/productos/tamales-rojos.jpg",
-      "desc": "Tamal de masa roja relleno de rajas de chile con queso. ¡Cantidad limitada!"
-    },
-    {
-      "id": "e13",
-      "nombre": "Tamales de rajas con queso · 6 piezas",
-      "precio": 21,
-      "cat": "Tamales",
-      "disponible": false,
-      "destacado": false,
-      "img": "assets/img/productos/tamales-rojos.jpg",
-      "desc": "Media docena de tamales de rajas con queso. Cantidad limitada."
-    },
-    {
       "id": "e4",
       "nombre": "Roles de canela",
       "precio": 5,
@@ -474,16 +728,6 @@ window.CACHANILLA = {
         "Azucaradas",
         "Chocolate"
       ]
-    },
-    {
-      "id": "d1",
-      "nombre": "Champurrado de galleta 12 oz",
-      "precio": 5,
-      "cat": "Bebidas",
-      "disponible": false,
-      "destacado": false,
-      "img": "assets/img/productos/champurrado.jpg",
-      "desc": "Bebida caliente de masa y chocolate, con galleta."
     },
     {
       "id": "p6",

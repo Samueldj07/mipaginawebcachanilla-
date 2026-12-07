@@ -103,16 +103,21 @@
   const cantTarjeta = p => pedido[clave(p.id, p.opciones ? opElegida[p.id] : '')] || 0;
   const totalProducto = p => Object.keys(pedido).filter(k => partes(k).id === p.id).reduce((s, k) => s + pedido[k], 0);
 
+  /* Productos que solo se venden ciertos días (campo "dias" del catálogo) */
+  const sirveDia = (p, f) => !f || !p.dias || p.dias.includes(f);
+  const nomDia = f => { const d = (D.diasPedido || []).find(x => x.fecha === f); return d ? d.etiqueta.split(' · ')[0] : f; };
+  if ($('#dia')) $('#dia').addEventListener('change', () => { pintarCatalogo(); pintarResumen(); });
   function pintarCatalogo() {
     $('#filtros').innerHTML = cats.map(c => `<button class="${c === actual ? 'on' : ''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
-    $('#catalogo').innerHTML = P.filter(p => actual === 'Todo' || p.cat === actual).map(p => {
+    const diaSel = $('#dia') ? $('#dia').value : '';
+    $('#catalogo').innerHTML = P.filter(p => (actual === 'Todo' || p.cat === actual) && sirveDia(p, diaSel)).map(p => {
       if (p.opciones && !opElegida[p.id]) opElegida[p.id] = p.opciones[0];
       const tot = totalProducto(p);
       return `
       <article class="card ${tot ? 'sel' : ''}" data-id="${p.id}">
         <div class="img">${fotoProducto(p)}<span class="tag">${esc(p.cat)}</span>${tot ? `<span class="tag" style="left:auto;right:12px;background:var(--rosa)">${tot} en tu pedido</span>` : ''}</div>
         <div class="body">
-          <h3>${esc(p.nombre)}</h3><p>${esc(p.desc)}</p>
+          <h3>${esc(p.nombre)}</h3>${p.dias && !diaSel ? `<p class="solo-dia">Solo: ${esc(p.dias.map(nomDia).join(' · '))}</p>` : ''}<p>${esc(p.desc)}</p>
           <div class="precio">${money(p.precio)}</div>
           ${p.opciones ? `<label class="nota" style="display:block;margin-top:8px">Sabor / tipo
             <select class="op" style="width:100%;padding:9px 10px;border-radius:10px;border:2px solid var(--linea);font-family:inherit;font-size:15px;margin-top:3px">
@@ -169,7 +174,9 @@
     e.preventDefault();
     const ls = lineas(); if (!ls.length) return;
     let cuando;
-    if ($('#dia')) { const d = dias.find(x => x.fecha === $('#dia').value); if (!d) return toast('Elige el día en que recoges', true); cuando = d.etiqueta; }
+    if ($('#dia')) { const d = dias.find(x => x.fecha === $('#dia').value); if (!d) return toast('Elige el día en que recoges', true); cuando = d.etiqueta;
+      const fuera = ls.filter(l => !sirveDia(l.p, d.fecha));
+      if (fuera.length) return toast(`Esto no se vende el ${d.etiqueta.split(' · ')[0]}: ${fuera.map(l => l.nombre).join(', ')}. Quítalo o escoge otro día.`, true); }
     else cuando = new Date($('#fecha').value + 'T12:00').toLocaleDateString('es-PR', { weekday: 'long', day: 'numeric', month: 'long' });
     let total = 0;
     const txt = ls.map(l => { total += l.p.precio * l.q; return `• ${l.q} × ${l.nombre} — ${money(l.p.precio * l.q)}`; });
