@@ -172,6 +172,18 @@
       </div>
     </article>`).join('');
 
+  /* Ver una promoción a pantalla completa */
+  document.addEventListener('click', e => {
+    const im = e.target.closest('.noticia .n-img img, .noticia .n-img'); if (!im) return;
+    const src = (im.tagName === 'IMG' ? im : im.querySelector('img')).getAttribute('src');
+    const v = document.createElement('div'); v.className = 'visor'; v.setAttribute('role', 'dialog');
+    v.innerHTML = `<img src="${esc(src)}" alt=""><button type="button">Cerrar</button>`;
+    const cerrar = () => { v.remove(); document.removeEventListener('keydown', tecla); };
+    const tecla = k => { if (k.key === 'Escape') cerrar(); };
+    v.addEventListener('click', ev => { if (ev.target !== v.querySelector('img')) cerrar(); });
+    document.addEventListener('keydown', tecla); document.body.appendChild(v);
+  });
+
   /* Animación de entrada */
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }

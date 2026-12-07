@@ -8,8 +8,7 @@
   window.videoFallo = (el, quitar) => {
     const box = el.closest('.video-box');
     if (box && quitar) { box.remove(); return; }
-    if (box) box.outerHTML = espacio('Video de La Cachanilla',
-      'Espacio para tu video: sube <code>cachanilla.mp4</code> a la carpeta <code>assets/video/</code>.');
+    if (box) box.remove();   // sin video propio: no se muestra ningún aviso al público
   };
 
   /* ---------- Publicaciones automáticas (feed JSON de Behold) ---------- */
@@ -91,11 +90,10 @@
         document.body.appendChild(s);
       } else if (window.instgrm) { window.instgrm.Embeds.process(); }
     } else if (!sinEspacios) {
-      const faltan = Math.max(1, (max || 3) - (conVideoLocal ? 1 : 0));
-      for (let i = 0; i < faltan; i++) {
-        html += espacio('Reel de @' + esc(N.instagram),
-          'Espacio para tus publicaciones. Conecta tu Instagram en <b>Panel → Instagram</b>.');
-      }
+      // Sin publicaciones conectadas: fotos reales de la panadería que llevan a Instagram
+      const ig = 'https://www.instagram.com/' + encodeURIComponent(N.instagram) + '/';
+      const fotos = [...new Set((window.CACHANILLA.productos || []).filter(p => p.img && !p.ilustracion).map(p => p.img))].slice(0, Math.max(1, (max || 3) - (conVideoLocal ? 1 : 0)));
+      html += fotos.map(f => `<a class="ig-foto rev" href="${esc(ig)}" target="_blank" rel="noopener"><img src="${esc(f)}" alt="" loading="lazy" onerror="this.parentNode.remove()"><span>Síguenos en Instagram · @${esc(N.instagram)}</span></a>`).join('');
     }
     cont.innerHTML = html;
     if (window.revelar) revelar();

@@ -334,3 +334,25 @@ svg.pin{width:18px;height:18px;fill:currentColor;flex:none}
 @media (prefers-reduced-motion:reduce){.aviso-top,.aviso-top::after,.aviso-top .av-icono,.aviso-top .av-cuenta{animation:none}}
 .nota-cierre{margin-top:8px;padding:10px 12px;border-radius:10px;background:#ffe3ef;color:#a3004f;font-weight:700;border-left:5px solid #e6007e}
 @media (max-width:640px){.aviso-top{font-size:13.5px}.aviso-top .wrap{padding:8px 12px;gap:4px 10px}.aviso-top .av-icono{font-size:18px}}
+
+/* Promociones completas: la imagen nunca se recorta y el texto va debajo */
+.noticia .n-img{aspect-ratio:auto;background:#fff8ec;position:relative;cursor:zoom-in}
+.noticia .n-img img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain}
+.noticia .n-img::after{content:"Toca para ampliar";position:absolute;right:10px;bottom:10px;background:rgba(18,40,107,.82);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;pointer-events:none}
+@media (max-width:760px){
+  .noticias{grid-template-columns:1fr;gap:26px}
+  .noticia .n-img img{max-height:none}
+  .noticia .n-body{padding:20px 18px 24px}
+  .noticia h3{font-size:24px;line-height:1.25}
+  .noticia p{font-size:17px;line-height:1.6;color:#4a4036}
+  .noticia .btn{align-self:stretch;text-align:center;font-size:17px;padding:14px 20px}
+}
+/* Visor de imagen a pantalla completa */
+.visor{position:fixed;inset:0;z-index:1000;background:rgba(10,14,35,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;animation:visorIn .2s ease}
+.visor img{max-width:100%;max-height:calc(100vh - 90px);object-fit:contain;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.5);touch-action:pinch-zoom}
+.visor button{margin-top:14px;background:#fff;color:#12286b;border:0;border-radius:999px;padding:12px 26px;font:700 16px Poppins,sans-serif}
+@keyframes visorIn{from{opacity:0}to{opacity:1}}
+
+.ig-foto{position:relative;display:block;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(18,40,107,.12);text-decoration:none}
+.ig-foto img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.ig-foto span{position:absolute;left:10px;right:10px;bottom:10px;background:linear-gradient(90deg,#833ab4,#e1306c,#f77737);color:#fff;font-weight:700;font-size:14px;text-align:center;padding:9px 12px;border-radius:999px}
