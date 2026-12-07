@@ -88,7 +88,7 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-07T10:12:00",
+  "actualizado": "2026-12-07T10:20:00",
   "semana": "Miércoles 9 (antojitos) · Sábado 12 de diciembre · Preventa de Roscas de Reyes",
   "pedidosNota": "Escoge primero el día: cada día tiene su menú. Miércoles 9: antojitos de 8 a.m. a 1 p.m. Sábado 12: panadería de 12 a 5 p.m. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%. Venta al momento hasta agotar existencias.",
   "diasPedido": [
