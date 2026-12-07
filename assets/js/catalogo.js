@@ -88,7 +88,7 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-07T10:20:00",
+  "actualizado": "2026-12-07T10:42:00",
   "semana": "Miércoles 9 (antojitos) · Sábado 12 de diciembre · Preventa de Roscas de Reyes",
   "pedidosNota": "Escoge primero el día: cada día tiene su menú. Miércoles 9: antojitos de 8 a.m. a 1 p.m. Sábado 12: panadería de 12 a 5 p.m. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%. Venta al momento hasta agotar existencias.",
   "diasPedido": [
@@ -157,7 +157,7 @@ window.CACHANILLA = {
     {
       "id": "m1",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/chilaquiles.jpg",
       "desc": "Totopos bañados en salsa roja o verde, con frijoles preparados con chorizo mexicano. Con cebolla, cilantro, sour cream y queso mozzarella (dinos si quieres alguno sin).",
       "nombre": "Chilaquiles",
       "precio": 13,
@@ -169,12 +169,13 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-09"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "m2",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/pollo.jpg",
       "desc": "Agrégale pollo a tus chilaquiles.",
       "nombre": "Pollo extra para chilaquiles",
       "precio": 3,
@@ -182,7 +183,8 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-09"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "e12",
@@ -191,7 +193,7 @@ window.CACHANILLA = {
       "cat": "Antojitos (miércoles)",
       "disponible": true,
       "destacado": true,
-      "img": "assets/img/productos/tamales-rojos.jpg",
+      "img": "assets/img/ilustraciones/tamal.jpg",
       "desc": "Tamal salado. Precio por pieza.",
       "opciones": [
         "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
@@ -199,7 +201,8 @@ window.CACHANILLA = {
       ],
       "dias": [
         "2026-12-09"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "e13",
@@ -208,7 +211,7 @@ window.CACHANILLA = {
       "cat": "Antojitos (miércoles)",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/tamales-rojos.jpg",
+      "img": "assets/img/ilustraciones/tamales-6.jpg",
       "desc": "Media docena de tamales salados.",
       "opciones": [
         "Estilo Sinaloa",
@@ -217,7 +220,8 @@ window.CACHANILLA = {
       ],
       "dias": [
         "2026-12-09"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "p1",
@@ -275,11 +279,12 @@ window.CACHANILLA = {
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/cubilete.jpg",
+      "img": "assets/img/ilustraciones/cubiletes.jpg",
       "desc": "Cubilete relleno de queso.",
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "e5",
@@ -288,15 +293,16 @@ window.CACHANILLA = {
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": true,
-      "img": "assets/img/productos/empanadas.jpg",
-      "desc": "Empanadas horneadas rellenas de cajeta, queso y piloncillo o queso y guayaba.",
+      "img": "assets/img/ilustraciones/empanadas.jpg",
+      "desc": "Empanadas horneadas rellenas de queso y piloncillo o de queso y guayaba.",
       "opciones": [
         "Queso y piloncillo",
         "Queso y guayaba"
       ],
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "p9",
@@ -305,16 +311,17 @@ window.CACHANILLA = {
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/piedra.jpg",
+      "img": "assets/img/ilustraciones/piedras.jpg",
       "desc": "Crujientes, con chocolate.",
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "s3",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/cemita-poblana.jpg",
       "desc": "Pan de cemita poblana.",
       "nombre": "Cemita poblana (salada)",
       "precio": 3,
@@ -322,12 +329,13 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "s4",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/mini-cemita.jpg",
       "desc": "Cemita pequeña rellena de queso y jalapeño.",
       "nombre": "Mini cemita poblana queso y jalapeño",
       "precio": 3,
@@ -335,12 +343,13 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "s5",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/concha-vegana.jpg",
       "desc": "Concha hecha sin ingredientes de origen animal.",
       "nombre": "Concha vegana",
       "precio": 3.5,
@@ -348,12 +357,13 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "s6",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/cemita-piloncillo-vegana.jpg",
       "desc": "Cemita dulce de piloncillo, vegana.",
       "nombre": "Cemita de piloncillo vegana",
       "precio": 3.5,
@@ -361,7 +371,8 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "p3",
@@ -383,16 +394,17 @@ window.CACHANILLA = {
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/polvorones.jpg",
       "desc": "Galleta de polvorón en tres colores.",
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "s7",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/magdalenas.jpg",
       "desc": "Magdalena esponjosa.",
       "nombre": "Guayabas / Magdalenas",
       "precio": 3,
@@ -404,12 +416,13 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "p19",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/bigotes.jpg",
       "desc": "Pan fino con cajeta.",
       "nombre": "Bigotes de cajeta",
       "precio": 4,
@@ -417,7 +430,8 @@ window.CACHANILLA = {
       "disponible": true,
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "e10",
@@ -426,16 +440,17 @@ window.CACHANILLA = {
       "cat": "Pan fino",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/troncos-canela.jpg",
+      "img": "assets/img/ilustraciones/troncos.jpg",
       "desc": "Troncos de pan fino con canela.",
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "s8",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/horchata.jpg",
       "desc": "Especial de la semana: horchata de arroz.",
       "nombre": "Agua de horchata (chica)",
       "precio": 5,
@@ -443,12 +458,13 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "s9",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/horchata.jpg",
       "desc": "Especial de la semana: horchata de arroz.",
       "nombre": "Agua de horchata (grande)",
       "precio": 8,
@@ -456,7 +472,8 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true
+      "disponible": true,
+      "ilustracion": true
     },
     {
       "id": "d1",
@@ -465,11 +482,12 @@ window.CACHANILLA = {
       "cat": "Bebidas",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/productos/champurrado.jpg",
+      "img": "assets/img/ilustraciones/champurrado.jpg",
       "desc": "Especial de la semana.",
       "dias": [
         "2026-12-12"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "r1",
@@ -508,13 +526,14 @@ window.CACHANILLA = {
       "cat": "Bebidas",
       "disponible": true,
       "destacado": false,
-      "img": "",
+      "img": "assets/img/ilustraciones/champurrado.jpg",
       "desc": "Champurrado de galleta y chocolate mexicano. Para acompañar la rosca. Se reserva con el 50%.",
       "deposito": 0.5,
       "dias": [
         "2027-01-04",
         "2027-01-06"
-      ]
+      ],
+      "ilustracion": true
     },
     {
       "id": "p4",

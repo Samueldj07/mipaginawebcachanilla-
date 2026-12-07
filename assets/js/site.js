@@ -194,7 +194,7 @@
   const D = window.CACHANILLA, esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const money = n => '$' + Number(n).toFixed(2).replace(/\.00$/, '');
   const vistos = new Set();
-  const prods = (D.productos || []).filter(p => p.img && !vistos.has(p.img) && vistos.add(p.img))
+  const prods = (D.productos || []).filter(p => p.img && !p.ilustracion && !vistos.has(p.img) && vistos.add(p.img))
     .sort((a, b) => (b.disponible !== false) - (a.disponible !== false));
   const sec = pista.closest('section'); sec.hidden = true;
   const existe = p => new Promise(ok => { const im = new Image(); im.onload = () => ok(p); im.onerror = () => ok(null); im.src = p.img; });
