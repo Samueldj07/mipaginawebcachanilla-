@@ -317,3 +317,20 @@ svg.pin{width:18px;height:18px;fill:currentColor;flex:none}
 @media (max-width:639px){.car-slide{flex-basis:100%}}
 
 .card .solo-dia{display:inline-block;margin:2px 0 6px;padding:3px 10px;border-radius:999px;background:#fff1c2;color:#7a4a00;font-size:13px;font-weight:700}
+
+/* Aviso importante animado */
+.aviso-top{position:relative;overflow:hidden;background:linear-gradient(90deg,#e6007e,#ee5876,#f2b705,#ee5876,#e6007e);background-size:300% 100%;animation:avFondo 6s linear infinite;color:#fff;font-size:15.5px}
+.aviso-top::after{content:"";position:absolute;top:0;bottom:0;width:120px;left:-140px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:avBrillo 3.2s ease-in-out infinite}
+.aviso-top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;padding:10px 16px;text-align:center;position:relative;z-index:1}
+.aviso-top .av-icono{font-size:22px;display:inline-block;animation:avTimbre 1.2s ease-in-out infinite}
+.aviso-top .av-txt b{text-transform:uppercase;letter-spacing:.3px}
+.aviso-top .av-cuenta{background:rgba(0,0,0,.22);padding:3px 10px;border-radius:999px;font-weight:800;font-variant-numeric:tabular-nums;animation:avLatido 1s ease-in-out infinite}
+.aviso-top .av-btn{background:#fff;color:#c4005f;text-decoration:none;font-weight:800;padding:6px 14px;border-radius:999px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+.aviso-top .av-btn:hover{transform:translateY(-1px)}
+@keyframes avFondo{to{background-position:300% 0}}
+@keyframes avBrillo{0%{left:-140px}60%,100%{left:110%}}
+@keyframes avTimbre{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(-16deg)}20%,40%{transform:rotate(16deg)}}
+@keyframes avLatido{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.aviso-top,.aviso-top::after,.aviso-top .av-icono,.aviso-top .av-cuenta{animation:none}}
+.nota-cierre{margin-top:8px;padding:10px 12px;border-radius:10px;background:#ffe3ef;color:#a3004f;font-weight:700;border-left:5px solid #e6007e}
+@media (max-width:640px){.aviso-top{font-size:13.5px}.aviso-top .wrap{padding:8px 12px;gap:4px 10px}.aviso-top .av-icono{font-size:18px}}

@@ -59,6 +59,26 @@
   document.addEventListener('click', e => { const b = e.target.closest('[data-copiar]'); if (!b) return;
     const v = b.dataset.copiar; (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(() => toast('Copiado: ' + v), () => toast(v)); });
 
+  /* Aviso importante animado (catalogo.js → aviso: {titulo, texto, hasta, enlace, boton}) */
+  const AV = D.aviso;
+  const avisoVivo = () => AV && AV.titulo && (!AV.hasta || Date.now() < new Date(AV.hasta).getTime());
+  function avisoHTML() {
+    if (!avisoVivo()) return '';
+    return `<div class="aviso-top" role="status"><div class="wrap">
+      <span class="av-icono" aria-hidden="true">⏰</span>
+      <span class="av-txt"><b>${esc(AV.titulo)}</b> ${esc(AV.texto || '')}</span>
+      ${AV.hasta ? `<span class="av-cuenta" data-hasta="${esc(AV.hasta)}"></span>` : ''}
+      ${AV.enlace ? `<a class="av-btn" href="${esc(AV.enlace)}">${esc(AV.boton || 'Haz tu pedido')}</a>` : ''}
+    </div></div>`;
+  }
+  const cuenta = () => document.querySelectorAll('.av-cuenta').forEach(el => {
+    const ms = new Date(el.dataset.hasta).getTime() - Date.now();
+    if (ms <= 0) { el.closest('.aviso-top').remove(); return; }
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, sg = Math.floor(ms / 1e3) % 60;
+    el.textContent = `Quedan ${d ? d + 'd ' : ''}${h}h ${String(m).padStart(2, '0')}m ${String(sg).padStart(2, '0')}s`;
+  });
+  setInterval(cuenta, 1000); setTimeout(cuenta, 0);
+
   const head = $('#site-header');
   if (head) {
     head.outerHTML = `
@@ -72,6 +92,7 @@
         </ul>
       </nav>
     </header>
+    ${avisoHTML()}
     ${U.direccion ? `<div class="barra-dir"><div class="wrap"><a href="${esc(U.mapa)}" target="_blank" rel="noopener">${PIN}<span><b>${esc(U.nombre)}</b> · ${esc(U.direccion)}, ${esc(U.ciudad)}</span></a>${U.horario ? `<span class="bd-hora">${esc(U.horario)}</span>` : ''}</div></div>` : ''}`;
     const b = $('.burger'), m = $('.menu');
     b.addEventListener('click', () => { m.classList.toggle('open'); b.setAttribute('aria-expanded', m.classList.contains('open')); });

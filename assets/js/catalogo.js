@@ -88,13 +88,14 @@ window.CACHANILLA = {
       ]
     }
   },
-  "actualizado": "2026-12-07T09:50:00",
+  "actualizado": "2026-12-07T10:05:00",
   "semana": "Miércoles 9 (antojitos) · Sábado 12 de diciembre · Preventa de Roscas de Reyes",
   "pedidosNota": "Escoge primero el día: cada día tiene su menú. Miércoles 9: antojitos de 8 a.m. a 1 p.m. Sábado 12: panadería de 12 a 5 p.m. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%. Venta al momento hasta agotar existencias.",
   "diasPedido": [
     {
       "fecha": "2026-12-09",
-      "etiqueta": "Miércoles 9 de diciembre · Antojitos · 8 a.m. a 1 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+      "etiqueta": "Miércoles 9 de diciembre · Antojitos · 8 a.m. a 1 p.m. · Cocina del Ángel, 1109 C. González, San Juan",
+      "cierre": "2026-12-08T18:00:00-04:00"
     },
     {
       "fecha": "2026-12-12",
@@ -114,7 +115,7 @@ window.CACHANILLA = {
     {
       "fecha": "2026-12-07",
       "titulo": "Miércoles de antojitos mexicanos to go",
-      "texto": "Este miércoles 9 de diciembre, recogido de 8:00 a.m. a 1:00 p.m. en la Cocina del Ángel: chilaquiles rojos o verdes $13 (con frijoles con chorizo; pollo +$3), tamales estilo Sinaloa o verdes de pollo $4 o $21 por 6, y conchitas $3.50. Preordena o llega directo; venta al momento hasta agotar existencias.",
+      "texto": "Este miércoles 9 de diciembre, recogido de 8:00 a.m. a 1:00 p.m. en la Cocina del Ángel: chilaquiles rojos o verdes $13 (con frijoles con chorizo; pollo +$3), tamales estilo Sinaloa o verdes de pollo $4 o $21 por 6, y conchitas $3.50. Recibimos pedidos hasta el martes 8 a las 6:00 p.m. ¡Haz tu preorden antes! También puedes llegar directo; venta al momento hasta agotar existencias.",
       "img": "assets/img/menu-miercoles-antojitos.jpg",
       "enlace": "pedidos.html",
       "boton": "Ordenar para el miércoles"
@@ -799,5 +800,12 @@ window.CACHANILLA = {
       "img": "assets/img/productos/jamaica.jpg",
       "desc": "Agua fresca de flor de jamaica, tamaño grande."
     }
-  ]
+  ],
+  "aviso": {
+    "titulo": "¡Importante!",
+    "texto": "Pedidos para el Miércoles de Antojitos hasta el martes 8 a las 6:00 p.m. No olvides hacer tu preorden antes de este horario.",
+    "hasta": "2026-12-08T18:00:00-04:00",
+    "enlace": "pedidos.html",
+    "boton": "Preordenar ahora"
+  }
 };

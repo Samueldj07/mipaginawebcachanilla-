@@ -45,6 +45,7 @@
           <label for="fecha">¿Qué día lo recoges? *</label>
           <select id="dia" required></select>
           <p class="nota" id="dirRecogido"></p>
+          <p class="nota-cierre" id="notaCierre" hidden></p>
           <input id="fecha" type="date" required style="display:none">
           <label for="entrega">Tipo de pedido</label>
           <select id="entrega">
@@ -90,7 +91,8 @@
     if (U && el) el.innerHTML = `<b>Recoges en:</b> ${esc(U.nombre)}, ${esc(U.direccion)}, ${esc(U.ciudad)} · <a href="${esc(U.mapa)}" target="_blank" rel="noopener">Ver mapa</a>`; }
   /* Días de recogido: los que configuran los dueños (solo fechas que no han pasado) */
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
-  const dias = (D.diasPedido || []).filter(d => new Date(d.fecha + 'T23:59') >= hoy);
+  const cerrado = d => d.cierre && Date.now() >= new Date(d.cierre).getTime();
+  const dias = (D.diasPedido || []).filter(d => new Date(d.fecha + 'T23:59') >= hoy && !cerrado(d));
   if (dias.length) {
     $('#dia').innerHTML = '<option value="">Elige el día…</option>' + dias.map(d => `<option value="${esc(d.fecha)}">${esc(d.etiqueta)}</option>`).join('');
     $('#fecha').required = false;
@@ -106,7 +108,12 @@
   /* Productos que solo se venden ciertos días (campo "dias" del catálogo) */
   const sirveDia = (p, f) => !f || !p.dias || p.dias.includes(f);
   const nomDia = f => { const d = (D.diasPedido || []).find(x => x.fecha === f); return d ? d.etiqueta.split(' · ')[0] : f; };
-  if ($('#dia')) $('#dia').addEventListener('change', () => { pintarCatalogo(); pintarResumen(); });
+  const pintarCierre = () => {
+    const d = (D.diasPedido || []).find(x => $('#dia') && x.fecha === $('#dia').value), el = $('#notaCierre'); if (!el) return;
+    el.hidden = !(d && d.cierre);
+    if (d && d.cierre) el.textContent = '⏰ Pedidos para este día hasta el ' + new Date(d.cierre).toLocaleString('es-PR', { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }) + ' ¡Haz tu preorden antes!';
+  };
+  if ($('#dia')) $('#dia').addEventListener('change', () => { pintarCatalogo(); pintarResumen(); pintarCierre(); });
   function pintarCatalogo() {
     $('#filtros').innerHTML = cats.map(c => `<button class="${c === actual ? 'on' : ''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
     const diaSel = $('#dia') ? $('#dia').value : '';
@@ -175,6 +182,7 @@
     const ls = lineas(); if (!ls.length) return;
     let cuando;
     if ($('#dia')) { const d = dias.find(x => x.fecha === $('#dia').value); if (!d) return toast('Elige el día en que recoges', true); cuando = d.etiqueta;
+      if (cerrado(d)) return toast('Ya cerraron los pedidos para ' + d.etiqueta.split(' · ')[0] + '. Escoge otro día.', true);
       const fuera = ls.filter(l => !sirveDia(l.p, d.fecha));
       if (fuera.length) return toast(`Esto no se vende el ${d.etiqueta.split(' · ')[0]}: ${fuera.map(l => l.nombre).join(', ')}. Quítalo o escoge otro día.`, true); }
     else cuando = new Date($('#fecha').value + 'T12:00').toLocaleDateString('es-PR', { weekday: 'long', day: 'numeric', month: 'long' });
