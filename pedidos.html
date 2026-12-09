@@ -188,8 +188,9 @@
     else cuando = new Date($('#fecha').value + 'T12:00').toLocaleDateString('es-PR', { weekday: 'long', day: 'numeric', month: 'long' });
     let total = 0;
     const txt = ls.map(l => { total += l.p.precio * l.q; return `• ${l.q} × ${l.nombre} — ${money(l.p.precio * l.q)}`; });
+    const codigo = 'P' + Date.now().toString(36).toUpperCase().slice(-6);
     const msg = [
-      `¡Hola ${D.negocio.nombre}! 🌮 Quiero hacer un pedido:`, '',
+      `¡Hola ${D.negocio.nombre}! 🌮 Quiero hacer un pedido (código ${codigo}):`, '',
       ...txt, '',
       `Subtotal: ${money(total)}`,
       `Total con IVU: ${money(totalActual)}`,
@@ -201,6 +202,16 @@
       `Tipo: ${$('#entrega').value}`,
       $('#notas').value.trim() ? `Notas: ${$('#notas').value.trim()}` : ''
     ].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
+    /* Copia del pedido a la hoja de Google (Pedidos La Cachanilla) */
+    const HS = D.negocio.pedidosSheet || {};
+    if (HS.url) {
+      try {
+        fetch(HS.url, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ clave: HS.clave || '', codigo, dia: cuando, nombre: $('#nombre').value.trim(), telefono: $('#tel').value.trim(),
+            productos: ls.map(l => `${l.q} × ${l.nombre}`).join('\n'), subtotal: Math.round(total * 100) / 100, ivu: Math.round((totalActual - total) * 100) / 100,
+            total: totalActual, deposito: depositoActual, pago: $('#pago').value || 'Al recoger', notas: [$('#entrega').value, $('#notas').value.trim()].filter(Boolean).join(' · ') }) }).catch(() => {});
+      } catch (e) {}
+    }
     window.open(`https://wa.me/${D.negocio.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
     toast('Abriendo WhatsApp… envía el mensaje para confirmar tu pedido');
     const aPagar = depositoActual || totalActual;

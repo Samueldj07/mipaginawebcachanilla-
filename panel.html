@@ -146,6 +146,8 @@
           <label class="campo"><span><input type="checkbox" id="pgTarjeta"> Aceptamos tarjeta en persona al recoger</span></label>
           <label class="campo"><span><input type="checkbox" id="pgEfectivo"> Aceptamos efectivo</span></label>
           <label class="campo">IVU que se suma en Pedidos (%)<input id="pgIvu" type="number" step="0.1" min="0" max="20"></label>
+          <label class="campo">Pedidos en Google Sheets · URL de la app web (termina en /exec)<input id="pgSheet" placeholder="https://script.google.com/macros/s/…/exec" autocapitalize="none"></label>
+          <p class="sub" style="font-size:12.5px;margin:-4px 0 0">Cada pedido de la página se copia en la hoja <a id="pgHoja" target="_blank" rel="noopener">Pedidos La Cachanilla</a>. Instrucciones en <code>herramientas/pedidos-google-sheets.gs</code>.</p>
         </div>
         <div class="caja">
           <h3>Cómo conseguir cada enlace</h3>
@@ -398,6 +400,8 @@ window.CACHANILLA = ${JSON.stringify(datos, null, 2)};
   function pintarPagos() {
     const g = Object.assign({}, NEG.pagos || {}, store.get('negocio_borrador', {}).pagos || {});
     $('#pgAth').value = g.athmovil || ''; $('#pgPaypal').value = g.paypal || ''; $('#pgVenmo').value = g.venmo || ''; $('#pgStripe').value = g.stripe || '';
+    const hs = Object.assign({}, NEG.pedidosSheet || {}, store.get('negocio_borrador', {}).pedidosSheet || {});
+    $('#pgSheet').value = hs.url || ''; if (hs.hoja) $('#pgHoja').href = hs.hoja;
     $('#pgTarjeta').checked = !!g.tarjetaEnPersona; $('#pgEfectivo').checked = !!g.efectivo; $('#pgIvu').value = g.ivu ?? 11.5;
   }
   $('#pgPublicar').onclick = () => {
@@ -407,7 +411,10 @@ window.CACHANILLA = ${JSON.stringify(datos, null, 2)};
     if (pp && /^https?:/.test(pp) && !/^https:\/\/(www\.)?(paypal\.me|paypal\.com)\//.test(pp)) return toast('El enlace de PayPal no es válido', true);
     const pagos = { athmovil: $('#pgAth').value.trim(), paypal: pp, venmo: $('#pgVenmo').value.trim().replace(/^@/, ''), stripe,
       tarjetaEnPersona: $('#pgTarjeta').checked, efectivo: $('#pgEfectivo').checked, ivu: Number($('#pgIvu').value || 11.5) };
-    store.set('negocio_borrador', Object.assign(store.get('negocio_borrador', {}), { pagos }));
+    const urlSheet = $('#pgSheet').value.trim();
+    if (urlSheet && !/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(urlSheet)) return toast('La URL de Google debe ser la de la app web y terminar en /exec', true);
+    const pedidosSheet = Object.assign({}, NEG.pedidosSheet || {}, { url: urlSheet });
+    store.set('negocio_borrador', Object.assign(store.get('negocio_borrador', {}), { pagos, pedidosSheet }));
     publicarCatalogo($('#pgPublicar'), 'Actualizar formas de pago');
   };
 
