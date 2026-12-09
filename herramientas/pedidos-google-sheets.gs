@@ -28,6 +28,7 @@ function doPost(e) {
     const num = v => Math.round((Number(v) || 0) * 100) / 100;
     hoja.appendRow([new Date(), txt(d.dia), txt(d.nombre), txt(d.telefono), txt(d.productos),
       num(d.subtotal), num(d.ivu), num(d.total), num(d.deposito), txt(d.pago), txt(d.notas), 'Nuevo', false, txt(d.codigo)]);
+    hoja.getRange(hoja.getLastRow(), 13).insertCheckboxes();   // casilla "Pagado" solo en filas con pedido
     if (AVISAR_A) {
       MailApp.sendEmail(AVISAR_A, `Nuevo pedido ${d.codigo} · ${d.nombre} · $${num(d.total)}`,
         `Recoge: ${d.dia}\nCliente: ${d.nombre} (${d.telefono})\n\n${d.productos}\n\nTotal: $${num(d.total)}` +
