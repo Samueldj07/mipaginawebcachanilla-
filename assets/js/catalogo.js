@@ -93,7 +93,7 @@ window.CACHANILLA = {
       "hoja": "https://docs.google.com/spreadsheets/d/1cPro86JHEc-ctul8ISdY0KlSF-QxnJZhkJfOe4Ri1s4/edit"
     }
   },
-  "actualizado": "2026-12-08T21:50:00",
+  "actualizado": "2026-12-11T08:20:00",
   "semana": "Miércoles 9 (antojitos) · Sábado 12 de diciembre · Preventa de Roscas de Reyes",
   "pedidosNota": "Escoge primero el día: cada día tiene su menú. Miércoles 9: antojitos de 8 a.m. a 1 p.m. Sábado 12: panadería de 12 a 5 p.m. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%. Venta al momento hasta agotar existencias.",
   "diasPedido": [
@@ -593,7 +593,7 @@ window.CACHANILLA = {
     {
       "id": "p20",
       "destacado": false,
-      "img": "",
+      "img": "assets/img/productos/piernitas.jpg",
       "desc": "Pan fino relleno de piña, crema pastelera o cajeta.",
       "nombre": "Piernitas",
       "precio": 4,
