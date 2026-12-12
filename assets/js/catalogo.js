@@ -16,12 +16,7 @@ window.CACHANILLA = {
     "videoLocal": "assets/video/cachanilla.mp4",
     "eventos": [
       {
-        "fecha": "Mié 9 dic",
-        "lugar": "Miércoles de antojitos mexicanos · Cocina del Ángel",
-        "nota": "8:00 a.m. a 1:00 p.m. · Chilaquiles, tamales y conchitas"
-      },
-      {
-        "fecha": "Sáb 12 dic",
+        "fecha": "HOY Sáb 12 dic",
         "lugar": "Panadería La Cachanilla · Cocina del Ángel",
         "nota": "12:00 p.m. a 5:00 p.m. o hasta agotar · 1109 C. González, San Juan"
       },
@@ -93,18 +88,13 @@ window.CACHANILLA = {
       "hoja": "https://docs.google.com/spreadsheets/d/1cPro86JHEc-ctul8ISdY0KlSF-QxnJZhkJfOe4Ri1s4/edit"
     }
   },
-  "actualizado": "2026-12-11T08:20:00",
-  "semana": "Miércoles 9 (antojitos) · Sábado 12 de diciembre · Preventa de Roscas de Reyes",
-  "pedidosNota": "Escoge primero el día: cada día tiene su menú. Miércoles 9: antojitos de 8 a.m. a 1 p.m. Sábado 12: panadería de 12 a 5 p.m. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%. Venta al momento hasta agotar existencias.",
+  "actualizado": "2026-12-12T10:25:00",
+  "semana": "Hoy sábado 12 de diciembre · Preventa de Roscas de Reyes",
+  "pedidosNota": "Hoy sábado 12 de diciembre, de 12:00 a 5:00 p.m. o hasta agotar existencias, en la Cocina del Ángel. Preordena o llega directo. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%.",
   "diasPedido": [
     {
-      "fecha": "2026-12-09",
-      "etiqueta": "Miércoles 9 de diciembre · Antojitos · 8 a.m. a 1 p.m. · Cocina del Ángel, 1109 C. González, San Juan",
-      "cierre": "2026-12-08T18:00:00-04:00"
-    },
-    {
       "fecha": "2026-12-12",
-      "etiqueta": "Sábado 12 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+      "etiqueta": "HOY sábado 12 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
     },
     {
       "fecha": "2027-01-04",
@@ -118,20 +108,12 @@ window.CACHANILLA = {
   "cursos": [],
   "noticias": [
     {
-      "fecha": "2026-12-07",
-      "titulo": "Miércoles de antojitos mexicanos to go",
-      "texto": "Este miércoles 9 de diciembre, recogido de 8:00 a.m. a 1:00 p.m. en la Cocina del Ángel: chilaquiles rojos o verdes $13 (con frijoles con chorizo; pollo +$3), tamales estilo Sinaloa o verdes de pollo $4 o $21 por 6, y conchitas $3.50. Recibimos pedidos hasta el martes 8 a las 6:00 p.m. ¡Haz tu preorden antes! También puedes llegar directo; venta al momento hasta agotar existencias.",
-      "img": "assets/img/menu-miercoles-antojitos.jpg",
-      "enlace": "pedidos.html",
-      "boton": "Ordenar para el miércoles"
-    },
-    {
-      "fecha": "2026-12-07",
-      "titulo": "Menú del sábado 12 de diciembre",
+      "fecha": "2026-12-12",
+      "titulo": "¡Hoy! Menú del sábado 12 de diciembre",
       "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. Nuevo: roscas de Reyes individuales (clásica $6, Nutella o nuez $7), concha vegana y cemita de piloncillo vegana, cemitas poblanas y magdalenas. Especial de la semana: agua de horchata $5 y $8 y champurrado de galleta $5.",
       "img": "assets/img/menu-12dic.jpg",
       "enlace": "pedidos.html",
-      "boton": "Preordenar"
+      "boton": "Ordenar para hoy"
     },
     {
       "fecha": "2026-12-06",
@@ -159,75 +141,6 @@ window.CACHANILLA = {
     }
   ],
   "productos": [
-    {
-      "id": "m1",
-      "destacado": false,
-      "img": "assets/img/ilustraciones/chilaquiles.jpg",
-      "desc": "Totopos bañados en salsa roja o verde, con frijoles preparados con chorizo mexicano. Con cebolla, cilantro, sour cream y queso mozzarella (dinos si quieres alguno sin).",
-      "nombre": "Chilaquiles",
-      "precio": 13,
-      "cat": "Antojitos (miércoles)",
-      "opciones": [
-        "Rojos",
-        "Verdes"
-      ],
-      "dias": [
-        "2026-12-09"
-      ],
-      "disponible": true,
-      "ilustracion": true
-    },
-    {
-      "id": "m2",
-      "destacado": false,
-      "img": "assets/img/ilustraciones/pollo.jpg",
-      "desc": "Agrégale pollo a tus chilaquiles.",
-      "nombre": "Pollo extra para chilaquiles",
-      "precio": 3,
-      "cat": "Antojitos (miércoles)",
-      "dias": [
-        "2026-12-09"
-      ],
-      "disponible": true,
-      "ilustracion": true
-    },
-    {
-      "id": "e12",
-      "nombre": "Tamal mexicano",
-      "precio": 4,
-      "cat": "Antojitos (miércoles)",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/ilustraciones/tamal.jpg",
-      "desc": "Tamal salado. Precio por pieza.",
-      "opciones": [
-        "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
-        "Verde de pollo"
-      ],
-      "dias": [
-        "2026-12-09"
-      ],
-      "ilustracion": true
-    },
-    {
-      "id": "e13",
-      "nombre": "Tamales mexicanos · 6 piezas",
-      "precio": 21,
-      "cat": "Antojitos (miércoles)",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/ilustraciones/tamales-6.jpg",
-      "desc": "Media docena de tamales salados.",
-      "opciones": [
-        "Estilo Sinaloa",
-        "Verdes de pollo",
-        "Mitad y mitad"
-      ],
-      "dias": [
-        "2026-12-09"
-      ],
-      "ilustracion": true
-    },
     {
       "id": "p1",
       "nombre": "Concha",
@@ -491,6 +404,75 @@ window.CACHANILLA = {
       "desc": "Especial de la semana.",
       "dias": [
         "2026-12-12"
+      ],
+      "ilustracion": true
+    },
+    {
+      "id": "m1",
+      "destacado": false,
+      "img": "assets/img/ilustraciones/chilaquiles.jpg",
+      "desc": "Totopos bañados en salsa roja o verde, con frijoles preparados con chorizo mexicano. Con cebolla, cilantro, sour cream y queso mozzarella (dinos si quieres alguno sin).",
+      "nombre": "Chilaquiles",
+      "precio": 13,
+      "cat": "Antojitos (miércoles)",
+      "opciones": [
+        "Rojos",
+        "Verdes"
+      ],
+      "dias": [
+        "2026-12-09"
+      ],
+      "disponible": false,
+      "ilustracion": true
+    },
+    {
+      "id": "m2",
+      "destacado": false,
+      "img": "assets/img/ilustraciones/pollo.jpg",
+      "desc": "Agrégale pollo a tus chilaquiles.",
+      "nombre": "Pollo extra para chilaquiles",
+      "precio": 3,
+      "cat": "Antojitos (miércoles)",
+      "dias": [
+        "2026-12-09"
+      ],
+      "disponible": false,
+      "ilustracion": true
+    },
+    {
+      "id": "e12",
+      "nombre": "Tamal mexicano",
+      "precio": 4,
+      "cat": "Antojitos (miércoles)",
+      "disponible": false,
+      "destacado": true,
+      "img": "assets/img/ilustraciones/tamal.jpg",
+      "desc": "Tamal salado. Precio por pieza.",
+      "opciones": [
+        "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
+        "Verde de pollo"
+      ],
+      "dias": [
+        "2026-12-09"
+      ],
+      "ilustracion": true
+    },
+    {
+      "id": "e13",
+      "nombre": "Tamales mexicanos · 6 piezas",
+      "precio": 21,
+      "cat": "Antojitos (miércoles)",
+      "disponible": false,
+      "destacado": false,
+      "img": "assets/img/ilustraciones/tamales-6.jpg",
+      "desc": "Media docena de tamales salados.",
+      "opciones": [
+        "Estilo Sinaloa",
+        "Verdes de pollo",
+        "Mitad y mitad"
+      ],
+      "dias": [
+        "2026-12-09"
       ],
       "ilustracion": true
     },
@@ -826,10 +808,10 @@ window.CACHANILLA = {
     }
   ],
   "aviso": {
-    "titulo": "¡Importante!",
-    "texto": "Pedidos para el Miércoles de Antojitos hasta el martes 8 a las 6:00 p.m. No olvides hacer tu preorden antes de este horario.",
-    "hasta": "2026-12-08T18:00:00-04:00",
+    "titulo": "¡Hoy abrimos!",
+    "texto": "Sábado 12 de diciembre, de 12:00 a 5:00 p.m. en la Cocina del Ángel. Roscas individuales, conchas veganas, cemitas, horchata y champurrado.",
+    "hasta": "2026-12-12T17:00:00-04:00",
     "enlace": "pedidos.html",
-    "boton": "Preordenar ahora"
+    "boton": "Ver el menú y ordenar"
   }
 };
