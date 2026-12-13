@@ -88,7 +88,7 @@ window.CACHANILLA = {
       "hoja": "https://docs.google.com/spreadsheets/d/1cPro86JHEc-ctul8ISdY0KlSF-QxnJZhkJfOe4Ri1s4/edit"
     }
   },
-  "actualizado": "2026-12-12T10:25:00",
+  "actualizado": "2026-12-13T10:15:00",
   "semana": "Hoy sábado 12 de diciembre · Preventa de Roscas de Reyes",
   "pedidosNota": "Hoy sábado 12 de diciembre, de 12:00 a 5:00 p.m. o hasta agotar existencias, en la Cocina del Ángel. Preordena o llega directo. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%.",
   "diasPedido": [
@@ -176,7 +176,7 @@ window.CACHANILLA = {
     {
       "id": "s2",
       "destacado": false,
-      "img": "assets/img/productos/rosca-reyes.jpg",
+      "img": "assets/img/productos/rosca-nutella.jpg",
       "desc": "Rosquita individual rellena.",
       "nombre": "Rosca de Reyes individual Nutella/nuez",
       "precio": 7,
@@ -229,12 +229,11 @@ window.CACHANILLA = {
       "cat": "Pan dulce",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/ilustraciones/piedras.jpg",
+      "img": "assets/img/productos/piedras.jpg",
       "desc": "Crujientes, con chocolate.",
       "dias": [
         "2026-12-12"
-      ],
-      "ilustracion": true
+      ]
     },
     {
       "id": "s3",
@@ -322,7 +321,7 @@ window.CACHANILLA = {
     {
       "id": "s7",
       "destacado": false,
-      "img": "assets/img/ilustraciones/magdalenas.jpg",
+      "img": "assets/img/productos/magdalenas.jpg",
       "desc": "Magdalena esponjosa.",
       "nombre": "Guayabas / Magdalenas",
       "precio": 3,
@@ -334,13 +333,12 @@ window.CACHANILLA = {
       "dias": [
         "2026-12-12"
       ],
-      "disponible": true,
-      "ilustracion": true
+      "disponible": true
     },
     {
       "id": "p19",
       "destacado": false,
-      "img": "assets/img/ilustraciones/bigotes.jpg",
+      "img": "assets/img/productos/bigotes.jpg",
       "desc": "Pan fino con cajeta.",
       "nombre": "Bigotes de cajeta",
       "precio": 4,
@@ -348,8 +346,7 @@ window.CACHANILLA = {
       "disponible": true,
       "dias": [
         "2026-12-12"
-      ],
-      "ilustracion": true
+      ]
     },
     {
       "id": "e10",
@@ -358,12 +355,11 @@ window.CACHANILLA = {
       "cat": "Pan fino",
       "disponible": true,
       "destacado": false,
-      "img": "assets/img/ilustraciones/troncos.jpg",
+      "img": "assets/img/productos/troncos.jpg",
       "desc": "Troncos de pan fino con canela.",
       "dias": [
         "2026-12-12"
-      ],
-      "ilustracion": true
+      ]
     },
     {
       "id": "s8",
