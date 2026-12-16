@@ -79,6 +79,8 @@ pre{padding:12px;overflow:auto;white-space:pre-wrap;word-break:break-all}
 .tile.sel{border-color:var(--cobalto);box-shadow:0 0 0 2px var(--cobalto)}
 .tile .q{position:absolute;top:8px;right:8px;background:var(--cobalto);color:#fff;border-radius:999px;min-width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;padding:0 6px;z-index:1}
 .tile-w{position:relative;display:flex}
+.tile-libre{border-style:dashed;border-color:var(--rosa);background:#fff6f9}
+.tile-libre .p{color:var(--cobalto)}
 .tile-w .tile{flex:1}
 .menos{position:absolute;right:8px;bottom:8px;width:40px;height:40px;border-radius:12px;background:var(--rosa);color:#fff;font-size:24px;font-weight:800;line-height:1;z-index:2}
 .carrito{width:370px;max-width:42vw;background:var(--papel);border-left:2px solid var(--linea);display:flex;flex-direction:column}
