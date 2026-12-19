@@ -93,8 +93,8 @@ window.CACHANILLA = {
       "hoja": "https://docs.google.com/spreadsheets/d/1cPro86JHEc-ctul8ISdY0KlSF-QxnJZhkJfOe4Ri1s4/edit"
     }
   },
-  "actualizado": "2026-12-14T07:00:00",
-  "semana": "Miércoles 16 de antojitos y sábado 19 de diciembre",
+  "actualizado": "2026-12-19T09:05:00",
+  "semana": "Hoy sábado 19 de diciembre",
   "pedidosNota": "Miércoles 16 de diciembre: antojitos para llevar, recogido de 8:00 a.m. a 1:00 p.m. (pedidos hasta el martes 15 a las 5:00 p.m.). Sábado 19 de diciembre: de 12:00 a 5:00 p.m. o hasta agotar existencias; puedes preordenar o llegar directo. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%.",
   "diasPedido": [
     {
@@ -128,7 +128,7 @@ window.CACHANILLA = {
     {
       "fecha": "2026-12-14",
       "titulo": "Menú del sábado 19 de diciembre",
-      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. Roscas de Reyes individuales (clásica $6, pistache con Nutella y nuez $7), bisquet integral, bigotes de cajeta, piedras con chocolate, teleras, empanadas, conchas, troncos de canela y más. Especial de la semana: agua de horchata o de mango/piña $5 y $8, y champurrado de galleta $5.",
+      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. ¡Añadimos piernitas rellenas ($4) y tamales mexicanos ($4 c/u o 6 por $21)! Roscas de Reyes individuales (clásica $6, pistache con Nutella y nuez $7), bisquet integral, bigotes de cajeta, piedras con chocolate, teleras, empanadas, conchas, troncos de canela y más. Especial de la semana: agua de horchata o de mango/piña $5 y $8, y champurrado de galleta $5.",
       "img": "assets/img/menu-19dic.jpg",
       "enlace": "pedidos.html",
       "boton": "Preordenar"
@@ -159,6 +159,65 @@ window.CACHANILLA = {
     }
   ],
   "productos": [
+    {
+      "id": "p20",
+      "destacado": true,
+      "img": "assets/img/productos/piernitas.jpg",
+      "desc": "Pan fino relleno de piña, crema pastelera o cajeta.",
+      "nombre": "Piernitas rellenas",
+      "precio": 4,
+      "cat": "Pan fino",
+      "opciones": [
+        "Piña",
+        "Crema pastelera",
+        "Cajeta"
+      ],
+      "disponible": true,
+      "dias": [
+        "2026-12-19"
+      ]
+    },
+    {
+      "id": "e12",
+      "nombre": "Tamal mexicano",
+      "precio": 4,
+      "cat": "Antojitos",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/ilustraciones/tamal.jpg",
+      "desc": "Salado o dulce. Precio por pieza.",
+      "opciones": [
+        "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
+        "Tinga de pollo (chipotle)",
+        "Fresa con queso (dulce)"
+      ],
+      "ilustracion": true,
+      "dias": [
+        "2026-12-16",
+        "2026-12-19"
+      ]
+    },
+    {
+      "id": "e13",
+      "nombre": "Tamales mexicanos · 6 piezas",
+      "precio": 21,
+      "cat": "Antojitos",
+      "disponible": true,
+      "destacado": true,
+      "img": "assets/img/ilustraciones/tamales-6.jpg",
+      "desc": "Media docena de tamales, salados o dulces.",
+      "opciones": [
+        "Estilo Sinaloa",
+        "Tinga de pollo (chipotle)",
+        "Fresa con queso (dulce)",
+        "Surtidos (dinos en las notas)"
+      ],
+      "ilustracion": true,
+      "dias": [
+        "2026-12-16",
+        "2026-12-19"
+      ]
+    },
     {
       "id": "p1",
       "nombre": "Concha",
@@ -471,45 +530,6 @@ window.CACHANILLA = {
       ]
     },
     {
-      "id": "e12",
-      "nombre": "Tamal mexicano",
-      "precio": 4,
-      "cat": "Antojitos (miércoles)",
-      "disponible": true,
-      "destacado": true,
-      "img": "assets/img/ilustraciones/tamal.jpg",
-      "desc": "Salado o dulce. Precio por pieza.",
-      "opciones": [
-        "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
-        "Tinga de pollo (chipotle)",
-        "Fresa con queso (dulce)"
-      ],
-      "ilustracion": true,
-      "dias": [
-        "2026-12-16"
-      ]
-    },
-    {
-      "id": "e13",
-      "nombre": "Tamales mexicanos · 6 piezas",
-      "precio": 21,
-      "cat": "Antojitos (miércoles)",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/ilustraciones/tamales-6.jpg",
-      "desc": "Media docena de tamales, salados o dulces.",
-      "opciones": [
-        "Estilo Sinaloa",
-        "Tinga de pollo (chipotle)",
-        "Fresa con queso (dulce)",
-        "Surtidos (dinos en las notas)"
-      ],
-      "ilustracion": true,
-      "dias": [
-        "2026-12-16"
-      ]
-    },
-    {
       "id": "r1",
       "nombre": "Rosca de Reyes pequeña",
       "precio": 26,
@@ -609,21 +629,6 @@ window.CACHANILLA = {
       "nombre": "Pelones de chocolate",
       "precio": 4,
       "cat": "Pan dulce",
-      "disponible": false
-    },
-    {
-      "id": "p20",
-      "destacado": false,
-      "img": "assets/img/productos/piernitas.jpg",
-      "desc": "Pan fino relleno de piña, crema pastelera o cajeta.",
-      "nombre": "Piernitas",
-      "precio": 4,
-      "cat": "Pan fino",
-      "opciones": [
-        "Piña",
-        "Crema pastelera",
-        "Cajeta"
-      ],
       "disponible": false
     },
     {
@@ -847,10 +852,10 @@ window.CACHANILLA = {
     }
   ],
   "aviso": {
-    "titulo": "¡Pide tus antojitos del miércoles!",
-    "texto": "Chilaquiles, tamales y conchitas para el miércoles 16. Recibimos pedidos hasta el martes 15 a las 5:00 p.m. ¡No olvides hacer tu preorden antes!",
-    "hasta": "2026-12-15T17:00:00-04:00",
+    "titulo": "¡Hoy abrimos! Sábado 19",
+    "texto": "De 12:00 a 5:00 p.m. en la Cocina del Ángel. Nuevo hoy: piernitas rellenas (piña, crema pastelera o cajeta) y tamales mexicanos, además de roscas individuales, conchas y aguas frescas.",
+    "hasta": "2026-12-19T17:00:00-04:00",
     "enlace": "pedidos.html",
-    "boton": "Ordenar ahora"
+    "boton": "Ver el menú y ordenar"
   }
 };
