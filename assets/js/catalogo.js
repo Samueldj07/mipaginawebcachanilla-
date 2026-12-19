@@ -93,7 +93,7 @@ window.CACHANILLA = {
       "hoja": "https://docs.google.com/spreadsheets/d/1cPro86JHEc-ctul8ISdY0KlSF-QxnJZhkJfOe4Ri1s4/edit"
     }
   },
-  "actualizado": "2026-12-19T09:05:00",
+  "actualizado": "2026-12-19T09:10:00",
   "semana": "Hoy sábado 19 de diciembre",
   "pedidosNota": "Miércoles 16 de diciembre: antojitos para llevar, recogido de 8:00 a.m. a 1:00 p.m. (pedidos hasta el martes 15 a las 5:00 p.m.). Sábado 19 de diciembre: de 12:00 a 5:00 p.m. o hasta agotar existencias; puedes preordenar o llegar directo. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%.",
   "diasPedido": [
@@ -128,7 +128,7 @@ window.CACHANILLA = {
     {
       "fecha": "2026-12-14",
       "titulo": "Menú del sábado 19 de diciembre",
-      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. ¡Añadimos piernitas rellenas ($4) y tamales mexicanos ($4 c/u o 6 por $21)! Roscas de Reyes individuales (clásica $6, pistache con Nutella y nuez $7), bisquet integral, bigotes de cajeta, piedras con chocolate, teleras, empanadas, conchas, troncos de canela y más. Especial de la semana: agua de horchata o de mango/piña $5 y $8, y champurrado de galleta $5.",
+      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. ¡Añadimos piernitas rellenas ($4) y tamales mexicanos ($4 c/u o 6 por $21)! Roscas de Reyes individuales (clásica $6, pistache con Nutella y nuez $7), bisquet integral, bigotes de cajeta, piedras con chocolate, teleras, empanadas, conchas, troncos de canela y más. Especial de la semana: agua de horchata o de jamaica $5 y $8, y champurrado de galleta $5.",
       "img": "assets/img/menu-19dic.jpg",
       "enlace": "pedidos.html",
       "boton": "Preordenar"
@@ -460,10 +460,7 @@ window.CACHANILLA = {
         "Mango",
         "Piña"
       ],
-      "dias": [
-        "2026-12-19"
-      ],
-      "disponible": true
+      "disponible": false
     },
     {
       "id": "s11",
@@ -478,10 +475,7 @@ window.CACHANILLA = {
         "Mango",
         "Piña"
       ],
-      "dias": [
-        "2026-12-19"
-      ],
-      "disponible": true
+      "disponible": false
     },
     {
       "id": "d1",
@@ -832,23 +826,29 @@ window.CACHANILLA = {
     },
     {
       "id": "d2",
-      "nombre": "Agua de jamaica 16 oz",
+      "nombre": "Agua de jamaica (chica)",
       "precio": 5,
       "cat": "Bebidas",
-      "disponible": false,
+      "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/jamaica.jpg",
-      "desc": "Agua fresca de flor de jamaica."
+      "desc": "Especial de la semana: agua fresca de jamaica.",
+      "dias": [
+        "2026-12-19"
+      ]
     },
     {
       "id": "d3",
-      "nombre": "Agua de jamaica 32 oz",
+      "nombre": "Agua de jamaica (grande)",
       "precio": 8,
       "cat": "Bebidas",
-      "disponible": false,
+      "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/jamaica.jpg",
-      "desc": "Agua fresca de flor de jamaica, tamaño grande."
+      "desc": "Especial de la semana: agua fresca de jamaica.",
+      "dias": [
+        "2026-12-19"
+      ]
     }
   ],
   "aviso": {
