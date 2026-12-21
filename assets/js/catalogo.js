@@ -16,19 +16,14 @@ window.CACHANILLA = {
     "videoLocal": "assets/video/cachanilla.mp4",
     "eventos": [
       {
-        "fecha": "Mié 16 dic",
+        "fecha": "Mié 23 dic",
         "lugar": "Miércoles de antojitos · Cocina del Ángel",
-        "nota": "Recogido 8:00 a.m. a 1:00 p.m. · pedidos hasta el martes 15, 5:00 p.m."
+        "nota": "Recogido 8:00 a.m. a 1:00 p.m. · pedidos hasta el martes 22, 5:00 p.m."
       },
       {
-        "fecha": "Sáb 19 dic",
+        "fecha": "Sáb 26 dic",
         "lugar": "Panadería La Cachanilla · Cocina del Ángel",
         "nota": "12:00 p.m. a 5:00 p.m. o hasta agotar · 1109 C. González, San Juan"
-      },
-      {
-        "fecha": "Sáb 19 dic",
-        "lugar": "Verbena Navideña · Río Piedras",
-        "nota": "Plaza de la Convalecencia"
       },
       {
         "fecha": "Lun 4 y Mié 6 ene",
@@ -93,18 +88,18 @@ window.CACHANILLA = {
       "hoja": "https://docs.google.com/spreadsheets/d/1cPro86JHEc-ctul8ISdY0KlSF-QxnJZhkJfOe4Ri1s4/edit"
     }
   },
-  "actualizado": "2026-12-19T09:10:00",
-  "semana": "Hoy sábado 19 de diciembre",
-  "pedidosNota": "Miércoles 16 de diciembre: antojitos para llevar, recogido de 8:00 a.m. a 1:00 p.m. (pedidos hasta el martes 15 a las 5:00 p.m.). Sábado 19 de diciembre: de 12:00 a 5:00 p.m. o hasta agotar existencias; puedes preordenar o llegar directo. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%.",
+  "actualizado": "2026-12-21T14:30:00",
+  "semana": "Miércoles 23 de antojitos y sábado 26 de diciembre",
+  "pedidosNota": "Miércoles 23 de diciembre: antojitos para llevar, recogido de 8:00 a.m. a 1:00 p.m. (pedidos hasta el martes 22 a las 5:00 p.m.). Sábado 26 de diciembre: de 12:00 a 5:00 p.m. o hasta agotar existencias; puedes preordenar o llegar directo. Las Roscas de Reyes grandes (4 y 6 de enero) se reservan con el 50%.",
   "diasPedido": [
     {
-      "fecha": "2026-12-16",
-      "etiqueta": "Miércoles 16 de diciembre · Antojitos · recogido 8 a.m. a 1 p.m. · Cocina del Ángel, 1109 C. González, San Juan",
-      "cierre": "2026-12-15T17:00:00-04:00"
+      "fecha": "2026-12-23",
+      "etiqueta": "Miércoles 23 de diciembre · Antojitos · recogido 8 a.m. a 1 p.m. · Cocina del Ángel, 1109 C. González, San Juan",
+      "cierre": "2026-12-22T17:00:00-04:00"
     },
     {
-      "fecha": "2026-12-19",
-      "etiqueta": "Sábado 19 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
+      "fecha": "2026-12-26",
+      "etiqueta": "Sábado 26 de diciembre · 12 a 5 p.m. · Cocina del Ángel, 1109 C. González, San Juan"
     },
     {
       "fecha": "2027-01-04",
@@ -118,18 +113,18 @@ window.CACHANILLA = {
   "cursos": [],
   "noticias": [
     {
-      "fecha": "2026-12-14",
-      "titulo": "Miércoles 16: antojitos mexicanos para llevar",
-      "texto": "Chilaquiles rojos o verdes $13 con frijoles con chorizo (pollo +$3). Tamales salados o dulces $4 o 6 por $21: estilo Sinaloa, tinga de pollo con chipotle y fresa con queso. Conchitas de vainilla, Oreo o chocolate $3.50. Recogido de 8:00 a.m. a 1:00 p.m. ¡Cerramos órdenes el martes a las 5:00 p.m.!",
-      "img": "assets/img/menu-miercoles-16dic.jpg",
+      "fecha": "2026-12-21",
+      "titulo": "Miércoles 23: tamales para llevar",
+      "texto": "Tamales salados o dulces $4 o 6 por $21: estilo Sinaloa, rajas con queso, fresa con queso y piña con pasas. Conchitas de vainilla, Biscoff o chocolate $3.50, bisquet de mantequilla $3.50 y agua fresca de jamaica con fresa (16 oz $5, 32 oz $8). Recogido de 8:00 a.m. a 1:00 p.m. ¡Cerramos órdenes el martes 22 a las 5:00 p.m.!",
+      "img": "assets/img/menu-miercoles-23dic.jpg",
       "enlace": "pedidos.html",
       "boton": "Ordenar para el miércoles"
     },
     {
-      "fecha": "2026-12-14",
-      "titulo": "Menú del sábado 19 de diciembre",
-      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. ¡Añadimos piernitas rellenas ($4) y tamales mexicanos ($4 c/u o 6 por $21)! Roscas de Reyes individuales (clásica $6, pistache con Nutella y nuez $7), bisquet integral, bigotes de cajeta, piedras con chocolate, teleras, empanadas, conchas, troncos de canela y más. Especial de la semana: agua de horchata o de jamaica $5 y $8, y champurrado de galleta $5.",
-      "img": "assets/img/menu-19dic.jpg",
+      "fecha": "2026-12-21",
+      "titulo": "Menú del sábado 26 de diciembre",
+      "texto": "De 12:00 a 5:00 p.m. o hasta agotar existencias. Conchas (vainilla, chocolate o Biscoff), bisquet de mantequilla, besos de nuez, piedras con chocolate, bolillos, herraduras, rosca de Reyes individual clásica, cubiletes de queso, marranitos de piloncillo, cuernitos, pan de mujer (queso o piloncillo) y borracho/payaso. Especial de la semana: agua de horchata o de jamaica $5 y $8, y atole de guayaba $5.",
+      "img": "assets/img/menu-26dic.jpg",
       "enlace": "pedidos.html",
       "boton": "Preordenar"
     },
@@ -160,24 +155,6 @@ window.CACHANILLA = {
   ],
   "productos": [
     {
-      "id": "p20",
-      "destacado": true,
-      "img": "assets/img/productos/piernitas.jpg",
-      "desc": "Pan fino relleno de piña, crema pastelera o cajeta.",
-      "nombre": "Piernitas rellenas",
-      "precio": 4,
-      "cat": "Pan fino",
-      "opciones": [
-        "Piña",
-        "Crema pastelera",
-        "Cajeta"
-      ],
-      "disponible": true,
-      "dias": [
-        "2026-12-19"
-      ]
-    },
-    {
       "id": "e12",
       "nombre": "Tamal mexicano",
       "precio": 4,
@@ -188,13 +165,13 @@ window.CACHANILLA = {
       "desc": "Salado o dulce. Precio por pieza.",
       "opciones": [
         "Estilo Sinaloa (cerdo con papa, zanahoria, aceituna y jalapeño)",
-        "Tinga de pollo (chipotle)",
-        "Fresa con queso (dulce)"
+        "Rajas con queso",
+        "Fresa con queso (dulce)",
+        "Piña con pasas (dulce)"
       ],
       "ilustracion": true,
       "dias": [
-        "2026-12-16",
-        "2026-12-19"
+        "2026-12-23"
       ]
     },
     {
@@ -203,19 +180,19 @@ window.CACHANILLA = {
       "precio": 21,
       "cat": "Antojitos",
       "disponible": true,
-      "destacado": true,
+      "destacado": false,
       "img": "assets/img/ilustraciones/tamales-6.jpg",
       "desc": "Media docena de tamales, salados o dulces.",
       "opciones": [
         "Estilo Sinaloa",
-        "Tinga de pollo (chipotle)",
+        "Rajas con queso",
         "Fresa con queso (dulce)",
+        "Piña con pasas (dulce)",
         "Surtidos (dinos en las notas)"
       ],
       "ilustracion": true,
       "dias": [
-        "2026-12-16",
-        "2026-12-19"
+        "2026-12-23"
       ]
     },
     {
@@ -224,18 +201,47 @@ window.CACHANILLA = {
       "precio": 3.5,
       "cat": "Pan dulce",
       "disponible": true,
-      "destacado": false,
+      "destacado": true,
       "img": "assets/img/productos/concha.jpg",
-      "desc": "Vainilla, Oreo o chocolate.",
+      "desc": "Vainilla, chocolate o Biscoff.",
       "opciones": [
-        "Chocolate",
         "Vainilla",
-        "Oreo"
+        "Chocolate",
+        "Biscoff"
       ],
       "dias": [
-        "2026-12-16",
-        "2026-12-19"
+        "2026-12-23",
+        "2026-12-26"
       ]
+    },
+    {
+      "id": "p3",
+      "nombre": "Bisquet de mantequilla",
+      "precio": 3.5,
+      "cat": "Pan dulce",
+      "disponible": true,
+      "destacado": false,
+      "img": "assets/img/productos/bisquet.jpg",
+      "desc": "Esponjoso, dorado y con mucha mantequilla.",
+      "dias": [
+        "2026-12-23",
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "p20",
+      "destacado": false,
+      "img": "assets/img/productos/piernitas.jpg",
+      "desc": "Pan fino relleno de piña, crema pastelera o cajeta.",
+      "nombre": "Piernitas rellenas",
+      "precio": 4,
+      "cat": "Pan fino",
+      "opciones": [
+        "Piña",
+        "Crema pastelera",
+        "Cajeta"
+      ],
+      "disponible": false
     },
     {
       "id": "s1",
@@ -247,7 +253,7 @@ window.CACHANILLA = {
       "cat": "Pan dulce",
       "disponible": true,
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
       ]
     },
     {
@@ -258,10 +264,7 @@ window.CACHANILLA = {
       "nombre": "Rosca de Reyes individual pistache con Nutella y nuez",
       "precio": 7,
       "cat": "Pan dulce",
-      "disponible": true,
-      "dias": [
-        "2026-12-19"
-      ]
+      "disponible": false
     },
     {
       "id": "p12",
@@ -274,7 +277,7 @@ window.CACHANILLA = {
       "desc": "Cubilete relleno de queso.",
       "ilustracion": true,
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
       ]
     },
     {
@@ -282,18 +285,15 @@ window.CACHANILLA = {
       "nombre": "Empanadas",
       "precio": 4,
       "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": true,
+      "disponible": false,
+      "destacado": false,
       "img": "assets/img/ilustraciones/empanadas.jpg",
       "desc": "Empanadas horneadas de cajeta o de queso con guayaba.",
       "opciones": [
         "Cajeta",
         "Queso y guayaba"
       ],
-      "ilustracion": true,
-      "dias": [
-        "2026-12-19"
-      ]
+      "ilustracion": true
     },
     {
       "id": "p9",
@@ -305,7 +305,67 @@ window.CACHANILLA = {
       "img": "assets/img/productos/piedras.jpg",
       "desc": "Crujientes, con chocolate.",
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
+      ]
+    },
+    {
+      "destacado": true,
+      "disponible": true,
+      "id": "n2",
+      "nombre": "Besos de nuez · 6 piezas",
+      "precio": 3.5,
+      "cat": "Pan dulce",
+      "img": "assets/img/productos/besos-nuez.jpg",
+      "desc": "Galletitas de nuez, paquete de 6 piezas.",
+      "dias": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "destacado": false,
+      "disponible": true,
+      "id": "n3",
+      "nombre": "Herraduras",
+      "precio": 4,
+      "cat": "Pan dulce",
+      "img": "assets/img/productos/herradura.jpg",
+      "desc": "Pan dulce en forma de herradura.",
+      "dias": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "destacado": false,
+      "disponible": true,
+      "id": "n4",
+      "nombre": "Pan de mujer",
+      "precio": 3,
+      "cat": "Pan dulce",
+      "img": "assets/img/productos/pan-de-mujer.jpg",
+      "desc": "Relleno de queso o de piloncillo.",
+      "opciones": [
+        "Queso",
+        "Piloncillo"
+      ],
+      "dias": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "destacado": true,
+      "disponible": true,
+      "id": "n5",
+      "nombre": "Borracho / Payaso",
+      "precio": 3.5,
+      "cat": "Pan dulce",
+      "img": "assets/img/productos/borracho.jpg",
+      "desc": "Pan dulce tradicional: borracho o payaso.",
+      "opciones": [
+        "Borracho",
+        "Payaso"
+      ],
+      "dias": [
+        "2026-12-26"
       ]
     },
     {
@@ -353,31 +413,15 @@ window.CACHANILLA = {
       "ilustracion": true
     },
     {
-      "id": "p3",
-      "nombre": "Bisquet integral de mantequilla",
-      "precio": 3.5,
-      "cat": "Pan dulce",
-      "disponible": true,
-      "destacado": false,
-      "img": "assets/img/productos/bisquet.jpg",
-      "desc": "Esponjoso, dorado y con mucha mantequilla.",
-      "dias": [
-        "2026-12-19"
-      ]
-    },
-    {
       "id": "p16",
       "nombre": "Polvorones tricolor",
       "precio": 1.5,
       "cat": "Pan dulce",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/ilustraciones/polvorones.jpg",
       "desc": "Galleta de polvorón en tres colores.",
-      "ilustracion": true,
-      "dias": [
-        "2026-12-19"
-      ]
+      "ilustracion": true
     },
     {
       "id": "s7",
@@ -401,23 +445,17 @@ window.CACHANILLA = {
       "nombre": "Bigotes de cajeta",
       "precio": 4,
       "cat": "Pan fino",
-      "disponible": true,
-      "dias": [
-        "2026-12-19"
-      ]
+      "disponible": false
     },
     {
       "id": "e10",
       "nombre": "Troncos de canela (pan fino)",
       "precio": 4,
       "cat": "Pan fino",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/troncos.jpg",
-      "desc": "Troncos de pan fino con canela.",
-      "dias": [
-        "2026-12-19"
-      ]
+      "desc": "Troncos de pan fino con canela."
     },
     {
       "id": "s8",
@@ -430,7 +468,7 @@ window.CACHANILLA = {
       "disponible": true,
       "ilustracion": true,
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
       ]
     },
     {
@@ -444,7 +482,7 @@ window.CACHANILLA = {
       "disponible": true,
       "ilustracion": true,
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
       ]
     },
     {
@@ -482,13 +520,24 @@ window.CACHANILLA = {
       "nombre": "Champurrado de galleta",
       "precio": 5,
       "cat": "Bebidas",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/ilustraciones/champurrado.jpg",
       "desc": "Especial de la semana.",
+      "ilustracion": true
+    },
+    {
+      "destacado": false,
+      "disponible": true,
+      "id": "d8",
+      "nombre": "Atole de guayaba",
+      "precio": 5,
+      "cat": "Bebidas",
+      "img": "assets/img/ilustraciones/champurrado.jpg",
       "ilustracion": true,
+      "desc": "Especial de la semana: atole calientito de guayaba.",
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
       ]
     },
     {
@@ -503,11 +552,8 @@ window.CACHANILLA = {
         "Rojos",
         "Verdes"
       ],
-      "disponible": true,
-      "ilustracion": true,
-      "dias": [
-        "2026-12-16"
-      ]
+      "disponible": false,
+      "ilustracion": true
     },
     {
       "id": "m2",
@@ -517,11 +563,8 @@ window.CACHANILLA = {
       "nombre": "Pollo extra para chilaquiles",
       "precio": 3,
       "cat": "Antojitos (miércoles)",
-      "disponible": true,
-      "ilustracion": true,
-      "dias": [
-        "2026-12-16"
-      ]
+      "disponible": false,
+      "ilustracion": true
     },
     {
       "id": "r1",
@@ -574,26 +617,20 @@ window.CACHANILLA = {
       "nombre": "Telera (pan de torta)",
       "precio": 2.5,
       "cat": "Pan salado",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/telera.jpg",
-      "desc": "Pan salado tradicional, perfecto para tortas.",
-      "dias": [
-        "2026-12-19"
-      ]
+      "desc": "Pan salado tradicional, perfecto para tortas."
     },
     {
       "id": "p5",
       "nombre": "Mini pan de torta queso y jalapeño",
       "precio": 2.5,
       "cat": "Pan salado",
-      "disponible": true,
+      "disponible": false,
       "destacado": false,
       "img": "assets/img/productos/telera-jalapeno.jpg",
-      "desc": "Mini telera rellena de queso con un toque de jalapeño.",
-      "dias": [
-        "2026-12-19"
-      ]
+      "desc": "Mini telera rellena de queso con un toque de jalapeño."
     },
     {
       "id": "e1",
@@ -627,7 +664,7 @@ window.CACHANILLA = {
     },
     {
       "id": "n1",
-      "destacado": true,
+      "destacado": false,
       "img": "assets/img/productos/bunuelos.jpg",
       "desc": "Especial navideño: buñuelos crujientes bañados en miel de piloncillo.",
       "nombre": "Buñuelos enmielados (piloncillo)",
@@ -637,7 +674,7 @@ window.CACHANILLA = {
     },
     {
       "id": "d4",
-      "destacado": true,
+      "destacado": false,
       "img": "",
       "desc": "Café de la olla con canela y piloncillo. Especial navideño.",
       "nombre": "Café de la olla 12 oz",
@@ -650,10 +687,13 @@ window.CACHANILLA = {
       "nombre": "Marranitos de piloncillo",
       "precio": 2.5,
       "cat": "Pan dulce",
-      "disponible": false,
+      "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/marranito.jpg",
-      "desc": "Cochinitos de piloncillo y especias, suaves por dentro."
+      "desc": "Cochinitos de piloncillo y especias, suaves por dentro.",
+      "dias": [
+        "2026-12-26"
+      ]
     },
     {
       "id": "p14",
@@ -667,13 +707,16 @@ window.CACHANILLA = {
     },
     {
       "id": "e2",
-      "nombre": "Cuernitos de canela (pan fino)",
-      "precio": 4,
+      "nombre": "Cuernitos",
+      "precio": 3.5,
       "cat": "Pan fino",
-      "disponible": false,
+      "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/cuernito.jpg",
-      "desc": "Cuernito de pan fino con canela, dorado y suave."
+      "desc": "Cuernito de pan fino con canela, dorado y suave.",
+      "dias": [
+        "2026-12-26"
+      ]
     },
     {
       "id": "e3",
@@ -695,7 +738,7 @@ window.CACHANILLA = {
       "precio": 3.5,
       "cat": "Pan dulce",
       "disponible": false,
-      "destacado": true,
+      "destacado": false,
       "img": "assets/img/productos/panque-platano.jpg",
       "desc": "Panqué húmedo de plátano con nuez y chocolate."
     },
@@ -705,7 +748,7 @@ window.CACHANILLA = {
       "precio": 4.5,
       "cat": "Pan dulce",
       "disponible": false,
-      "destacado": true,
+      "destacado": false,
       "img": "assets/img/productos/nino-envuelto.jpg",
       "desc": "Rollo de pastel esponjoso relleno de fresa con coco."
     },
@@ -724,10 +767,13 @@ window.CACHANILLA = {
       "nombre": "Bolillo natural",
       "precio": 2.5,
       "cat": "Pan salado",
-      "disponible": false,
+      "disponible": true,
       "destacado": false,
       "img": "assets/img/productos/bolillo.jpg",
-      "desc": "El pan blanco clásico de México: crujiente por fuera y suave por dentro."
+      "desc": "El pan blanco clásico de México: crujiente por fuera y suave por dentro.",
+      "dias": [
+        "2026-12-26"
+      ]
     },
     {
       "id": "e9",
@@ -834,7 +880,7 @@ window.CACHANILLA = {
       "img": "assets/img/productos/jamaica.jpg",
       "desc": "Especial de la semana: agua fresca de jamaica.",
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
       ]
     },
     {
@@ -847,15 +893,41 @@ window.CACHANILLA = {
       "img": "assets/img/productos/jamaica.jpg",
       "desc": "Especial de la semana: agua fresca de jamaica.",
       "dias": [
-        "2026-12-19"
+        "2026-12-26"
+      ]
+    },
+    {
+      "destacado": false,
+      "disponible": true,
+      "id": "d6",
+      "nombre": "Agua de jamaica con fresa 16 oz",
+      "precio": 5,
+      "cat": "Bebidas",
+      "img": "assets/img/productos/jamaica.jpg",
+      "desc": "Agua fresca de jamaica con fresa.",
+      "dias": [
+        "2026-12-23"
+      ]
+    },
+    {
+      "destacado": false,
+      "disponible": true,
+      "id": "d7",
+      "nombre": "Agua de jamaica con fresa 32 oz",
+      "precio": 8,
+      "cat": "Bebidas",
+      "img": "assets/img/productos/jamaica.jpg",
+      "desc": "Agua fresca de jamaica con fresa.",
+      "dias": [
+        "2026-12-23"
       ]
     }
   ],
   "aviso": {
-    "titulo": "¡Hoy abrimos! Sábado 19",
-    "texto": "De 12:00 a 5:00 p.m. en la Cocina del Ángel. Nuevo hoy: piernitas rellenas (piña, crema pastelera o cajeta) y tamales mexicanos, además de roscas individuales, conchas y aguas frescas.",
-    "hasta": "2026-12-19T17:00:00-04:00",
+    "titulo": "¡Pide tus tamales del miércoles 23!",
+    "texto": "Tamales salados y dulces, conchitas, bisquets y agua de jamaica con fresa. Recibimos pedidos hasta el martes 22 a las 5:00 p.m. ¡Haz tu preorden antes!",
+    "hasta": "2026-12-22T17:00:00-04:00",
     "enlace": "pedidos.html",
-    "boton": "Ver el menú y ordenar"
+    "boton": "Ordenar ahora"
   }
 };
